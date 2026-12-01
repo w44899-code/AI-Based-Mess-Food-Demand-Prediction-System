@@ -1,0 +1,721 @@
+date,day_of_week,meal_type,menu_items,main_dish,meal_preference_score,hostel_occupancy,is_weekend,is_holiday,is_exam_period,is_campus_event,campus_event_type,class_activity_level,average_temperature_c,rainfall_mm,previous_same_meal_attendance,same_meal_last_week_attendance,rolling_7_day_attendance,food_prepared_portions,leftover_portions,actual_attendance,is_synthetic,menu_source
+2026-07-27,Monday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,511,0,0,0,0,None,Normal,33.1,0.0,383.2,383.2,383.2,384,29,355,True,synthetic_extension
+2026-07-27,Monday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,511,0,0,0,0,None,Normal,33.1,0.0,383.2,383.2,383.2,485,31,454,True,synthetic_extension
+2026-07-27,Monday,High Tea,"Aloo Chole Tikki, Tea, Coffee, Milk",Aloo Chole Tikki,4.5,511,0,0,0,0,None,Normal,33.1,0.0,383.2,383.2,383.2,353,27,326,True,synthetic_extension
+2026-07-27,Monday,Dinner,"Palak Paneer, Daal Makhni, Jeera Rice, Roti",Palak Paneer,4.5,511,0,0,0,0,None,Normal,33.1,0.0,383.2,383.2,383.2,500,25,475,True,synthetic_extension
+2026-07-28,Tuesday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,490,0,0,0,0,None,Normal,32.4,0.0,355.0,355.0,355.0,374,24,350,True,synthetic_extension
+2026-07-28,Tuesday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,490,0,0,0,0,None,Normal,32.4,0.0,454.0,454.0,454.0,440,22,418,True,synthetic_extension
+2026-07-28,Tuesday,High Tea,"Bhel Puri, Tea, Coffee, Milk",Bhel Puri,4.2,490,0,0,0,0,None,Normal,32.4,0.0,326.0,326.0,326.0,313,12,301,True,synthetic_extension
+2026-07-28,Tuesday,Dinner,"Malai Kofta, Dum Biryani, Boondi Raita, Roti",Malai Kofta,3.6,490,0,0,0,0,None,Normal,32.4,0.0,475.0,475.0,475.0,461,16,445,True,synthetic_extension
+2026-07-29,Wednesday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter",Uttapam,4.7,510,0,0,0,0,None,Normal,30.9,0.0,350.0,355.0,352.5,398,28,370,True,synthetic_extension
+2026-07-29,Wednesday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,510,0,0,0,0,None,Normal,30.9,0.0,418.0,454.0,436.0,458,24,434,True,synthetic_extension
+2026-07-29,Wednesday,High Tea,"Pasta, Tea, Coffee, Milk",Pasta,4.0,510,0,0,0,0,None,Normal,30.9,0.0,301.0,326.0,313.5,322,14,308,True,synthetic_extension
+2026-07-29,Wednesday,Dinner,"Besan gatta, Lauki Chana, Daal Tadka, Rice, Roti",Besan Gatta,3.3,510,0,0,0,0,None,Normal,30.9,0.0,445.0,475.0,460.0,452,26,426,True,synthetic_extension
+2026-07-30,Thursday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,514,0,0,0,0,None,Normal,35.5,0.0,370.0,355.0,358.3,403,28,375,True,synthetic_extension
+2026-07-30,Thursday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Buttermilk, Roti",Kadhi Pakoda,3.8,514,0,0,0,0,None,Normal,35.5,0.0,434.0,454.0,435.3,475,17,458,True,synthetic_extension
+2026-07-30,Thursday,High Tea,"Samosa, Tea, Coffee, Milk, Chutney",Samosa,4.5,514,0,0,0,0,None,Normal,35.5,0.0,308.0,326.0,311.7,342,19,323,True,synthetic_extension
+2026-07-30,Thursday,Dinner,"Paneer Toofani, Green Rice, Masoor Ki Dal, Roti",Paneer Toofani,4.0,514,0,0,0,0,None,Normal,35.5,0.0,426.0,475.0,448.7,493,28,465,True,synthetic_extension
+2026-07-31,Friday,Breakfast,"Moong Dal Chilla, Chutney, Bread, Butter, Milk",Moong Dal Chilla,3.9,509,0,0,0,0,None,Normal,31.6,0.0,375.0,355.0,362.5,371,15,356,True,synthetic_extension
+2026-07-31,Friday,Lunch,"Malai Pyaz, Sevtamatar, Daal, Rice, Buttermilk, Roti",Malai Pyaz,3.2,509,0,0,0,0,None,Normal,31.6,0.0,458.0,454.0,441.0,425,22,403,True,synthetic_extension
+2026-07-31,Friday,High Tea,"Dal Vada, Tea, Coffee, Milk",Dal Vada,3.4,509,0,0,0,0,None,Normal,31.6,0.0,323.0,326.0,314.5,314,24,290,True,synthetic_extension
+2026-07-31,Friday,Dinner,"Daal Baati Churma, Paratha, Aloo Matar, Rice",Daal Baati Churma,3.1,509,0,0,0,0,None,Normal,31.6,0.0,465.0,475.0,452.8,439,19,420,True,synthetic_extension
+2026-08-01,Saturday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea",Daal Pakwaan,2.6,437,1,0,0,0,None,Low,29.6,27.0,356.0,355.0,361.2,222,15,207,True,synthetic_extension
+2026-08-01,Saturday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti, Salad",Rajma,4.8,437,1,0,0,0,None,Low,29.6,27.0,403.0,454.0,433.4,426,17,409,True,synthetic_extension
+2026-08-01,Saturday,High Tea,"Maggie, Tea, Coffee, Milk",Maggie,4.8,437,1,0,0,0,None,Low,29.6,27.0,290.0,326.0,309.6,324,17,307,True,synthetic_extension
+2026-08-01,Saturday,Dinner,"Achari Aloo, Kala Chana, Dal, Rice, Sweet, Roti",Achari Aloo,3.5,437,1,0,0,0,None,Low,29.6,27.0,420.0,475.0,446.2,388,28,360,True,synthetic_extension
+2026-08-02,Sunday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,430,1,0,0,0,None,Low,31.4,0.0,207.0,355.0,335.5,275,13,262,True,synthetic_extension
+2026-08-02,Sunday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Rice, Roti",Honey Chilli Potato,4.7,430,1,0,0,0,None,Low,31.4,0.0,409.0,454.0,429.3,440,24,416,True,synthetic_extension
+2026-08-02,Sunday,High Tea,"Bread Pakoda, Tea, Coffee, Milk",Bread Pakoda,4.0,430,1,0,0,0,None,Low,31.4,0.0,307.0,326.0,309.2,253,7,246,True,synthetic_extension
+2026-08-02,Sunday,Dinner,"Chole Bhature, Masala Rice, Boondi Raita, Ice Cream, Chicken, Roti",Chole Bhature,4.8,430,1,0,0,0,None,Low,31.4,0.0,360.0,475.0,431.8,387,23,364,True,synthetic_extension
+2026-08-03,Monday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,504,0,0,0,0,None,Normal,29.6,0.0,262.0,355.0,325.0,419,26,393,True,synthetic_extension
+2026-08-03,Monday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti",Soyabean Masala,2.5,504,0,0,0,0,None,Normal,29.6,0.0,416.0,454.0,427.4,373,15,358,True,synthetic_extension
+2026-08-03,Monday,High Tea,"Paani Puri, Tea, Coffee, Milk",Paani Puri,4.3,504,0,0,0,0,None,Normal,29.6,0.0,246.0,326.0,300.1,318,18,300,True,synthetic_extension
+2026-08-03,Monday,Dinner,"Matar Paneer, Mix Daal, Jeera Rice, Gulab Jamun, Roti",Matar Paneer,4.8,504,0,0,0,0,None,Normal,29.6,0.0,364.0,475.0,422.1,498,22,476,True,synthetic_extension
+2026-08-04,Tuesday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,525,0,0,0,0,None,Normal,31.5,8.0,393.0,350.0,330.4,445,27,418,True,synthetic_extension
+2026-08-04,Tuesday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,525,0,0,0,0,None,Normal,31.5,8.0,358.0,418.0,413.7,491,22,469,True,synthetic_extension
+2026-08-04,Tuesday,High Tea,"Crispy Corn, Tea, Coffee, Milk",Crispy Corn,4.0,525,0,0,0,0,None,Normal,31.5,8.0,300.0,301.0,296.4,347,27,320,True,synthetic_extension
+2026-08-04,Tuesday,Dinner,"Dum Aloo, Cabbage Matar, Daal, Rice, Roti",Dum Aloo,3.7,525,0,0,0,0,None,Normal,31.5,8.0,476.0,445.0,422.3,515,40,475,True,synthetic_extension
+2026-08-05,Wednesday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,482,0,0,0,0,None,Normal,31.6,0.0,418.0,370.0,340.1,390,27,363,True,synthetic_extension
+2026-08-05,Wednesday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,482,0,0,0,0,None,Normal,31.6,0.0,469.0,434.0,421.0,451,28,423,True,synthetic_extension
+2026-08-05,Wednesday,High Tea,"White Dhokla, Green Chutney, Tea, Coffee",White Dhokla,3.6,482,0,0,0,0,None,Normal,31.6,0.0,320.0,308.0,299.1,307,21,286,True,synthetic_extension
+2026-08-05,Wednesday,Dinner,"Kadhai Paneer, Daal Makhani, Jeera Rice, Roti, Salad",Kadhai Paneer,4.8,482,0,0,0,0,None,Normal,31.6,0.0,475.0,426.0,426.6,463,29,434,True,synthetic_extension
+2026-08-06,Thursday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter",Uttapam,4.7,485,0,0,0,0,None,Normal,32.1,3.3,363.0,375.0,339.1,392,29,363,True,synthetic_extension
+2026-08-06,Thursday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,485,0,0,0,0,None,Normal,32.1,3.3,423.0,458.0,419.4,425,21,404,True,synthetic_extension
+2026-08-06,Thursday,High Tea,"Cutlet, Tea, Coffee, Milk",Cutlet,3.8,485,0,0,0,0,None,Normal,32.1,3.3,286.0,323.0,296.0,268,12,256,True,synthetic_extension
+2026-08-06,Thursday,Dinner,"Palak Paneer, Daal Makhni, Jeera Rice, Roti",Palak Paneer,4.5,485,0,0,0,0,None,Normal,32.1,3.3,434.0,465.0,427.7,468,36,432,True,synthetic_extension
+2026-08-07,Friday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,507,0,0,0,0,None,Normal,29.8,4.0,363.0,356.0,337.4,402,26,376,True,synthetic_extension
+2026-08-07,Friday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Buttermilk, Roti",Kadhi Pakoda,3.8,507,0,0,0,0,None,Normal,29.8,4.0,404.0,403.0,411.7,475,33,442,True,synthetic_extension
+2026-08-07,Friday,High Tea,"Aloo Chole Tikki, Tea, Coffee, Milk",Aloo Chole Tikki,4.5,507,0,0,0,0,None,Normal,29.8,4.0,256.0,290.0,286.4,337,15,322,True,synthetic_extension
+2026-08-07,Friday,Dinner,"Malai Kofta, Dum Biryani, Boondi Raita, Roti",Malai Kofta,3.6,507,0,0,0,0,None,Normal,29.8,4.0,432.0,420.0,423.0,505,27,478,True,synthetic_extension
+2026-08-08,Saturday,Breakfast,"Moong Dal Chilla, Chutney, Bread, Butter, Milk",Moong Dal Chilla,3.9,419,1,0,0,0,None,Low,31.9,0.0,376.0,207.0,340.3,264,15,249,True,synthetic_extension
+2026-08-08,Saturday,Lunch,"Malai Pyaz, Sevtamatar, Daal, Rice, Buttermilk, Roti",Malai Pyaz,3.2,419,1,0,0,0,None,Low,31.9,0.0,442.0,409.0,417.3,355,19,336,True,synthetic_extension
+2026-08-08,Saturday,High Tea,"Bhel Puri, Tea, Coffee, Milk",Bhel Puri,4.2,419,1,0,0,0,None,Low,31.9,0.0,322.0,307.0,291.0,261,12,249,True,synthetic_extension
+2026-08-08,Saturday,Dinner,"Besan gatta, Lauki Chana, Daal Tadka, Rice, Roti",Besan Gatta,3.3,419,1,0,0,0,None,Low,31.9,0.0,478.0,360.0,431.3,358,32,326,True,synthetic_extension
+2026-08-09,Sunday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea",Daal Pakwaan,2.6,436,1,0,0,0,None,Low,38.3,4.3,249.0,262.0,346.3,209,13,196,True,synthetic_extension
+2026-08-09,Sunday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti, Salad",Rajma,4.8,436,1,0,0,0,None,Low,38.3,4.3,336.0,416.0,406.9,413,12,401,True,synthetic_extension
+2026-08-09,Sunday,High Tea,"Pasta, Tea, Coffee, Milk",Pasta,4.0,436,1,0,0,0,None,Low,38.3,4.3,249.0,246.0,282.7,265,10,255,True,synthetic_extension
+2026-08-09,Sunday,Dinner,"Paneer Toofani, Green Rice, Masoor Ki Dal, Roti",Paneer Toofani,4.0,436,1,0,0,0,None,Low,38.3,4.3,326.0,364.0,426.4,411,24,387,True,synthetic_extension
+2026-08-10,Monday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,490,0,0,0,0,None,Normal,32.6,0.0,196.0,393.0,336.9,391,27,364,True,synthetic_extension
+2026-08-10,Monday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Rice, Roti",Honey Chilli Potato,4.7,490,0,0,0,0,None,Normal,32.6,0.0,401.0,358.0,404.7,469,26,443,True,synthetic_extension
+2026-08-10,Monday,High Tea,"Samosa, Tea, Coffee, Milk, Chutney",Samosa,4.5,490,0,0,0,0,None,Normal,32.6,0.0,255.0,300.0,284.0,334,16,318,True,synthetic_extension
+2026-08-10,Monday,Dinner,"Daal Baati Churma, Paratha, Aloo Matar, Rice",Daal Baati Churma,3.1,490,0,0,0,0,None,Normal,32.6,0.0,387.0,476.0,429.7,442,27,415,True,synthetic_extension
+2026-08-11,Tuesday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,501,0,0,0,0,None,Normal,31.6,0.0,364.0,418.0,332.7,379,23,356,True,synthetic_extension
+2026-08-11,Tuesday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti",Soyabean Masala,2.5,501,0,0,0,0,None,Normal,31.6,0.0,443.0,469.0,416.9,382,21,361,True,synthetic_extension
+2026-08-11,Tuesday,High Tea,"Dal Vada, Tea, Coffee, Milk",Dal Vada,3.4,501,0,0,0,0,None,Normal,31.6,0.0,318.0,320.0,286.6,293,18,275,True,synthetic_extension
+2026-08-11,Tuesday,Dinner,"Achari Aloo, Kala Chana, Dal, Rice, Sweet, Roti",Achari Aloo,3.5,501,0,0,0,0,None,Normal,31.6,0.0,415.0,475.0,421.0,440,22,418,True,synthetic_extension
+2026-08-12,Wednesday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,495,0,0,0,0,None,Normal,32.4,0.0,356.0,363.0,323.9,409,29,380,True,synthetic_extension
+2026-08-12,Wednesday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,495,0,0,0,0,None,Normal,32.4,0.0,361.0,423.0,401.4,504,36,468,True,synthetic_extension
+2026-08-12,Wednesday,High Tea,"Maggie, Tea, Coffee, Milk",Maggie,4.8,495,0,0,0,0,None,Normal,32.4,0.0,275.0,286.0,280.1,342,22,320,True,synthetic_extension
+2026-08-12,Wednesday,Dinner,"Chole Bhature, Masala Rice, Boondi Raita, Ice Cream, Chicken, Roti",Chole Bhature,4.8,495,0,0,0,0,None,Normal,32.4,0.0,418.0,434.0,412.9,509,36,473,True,synthetic_extension
+2026-08-13,Thursday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,510,0,0,0,0,None,Normal,34.8,29.5,380.0,363.0,326.3,394,27,367,True,synthetic_extension
+2026-08-13,Thursday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,510,0,0,0,0,None,Normal,34.8,29.5,468.0,404.0,407.9,487,28,459,True,synthetic_extension
+2026-08-13,Thursday,High Tea,"Bread Pakoda, Tea, Coffee, Milk",Bread Pakoda,4.0,510,0,0,0,0,None,Normal,34.8,29.5,320.0,256.0,285.0,318,15,303,True,synthetic_extension
+2026-08-13,Thursday,Dinner,"Matar Paneer, Mix Daal, Jeera Rice, Gulab Jamun, Roti",Matar Paneer,4.8,510,0,0,0,0,None,Normal,34.8,29.5,473.0,432.0,418.4,542,32,510,True,synthetic_extension
+2026-08-14,Friday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter",Uttapam,4.7,523,0,0,0,0,None,Normal,32.6,0.0,367.0,376.0,326.9,376,9,367,True,synthetic_extension
+2026-08-14,Friday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,523,0,0,0,0,None,Normal,32.6,0.0,459.0,442.0,415.7,467,23,444,True,synthetic_extension
+2026-08-14,Friday,High Tea,"Paani Puri, Tea, Coffee, Milk",Paani Puri,4.3,523,0,0,0,0,None,Normal,32.6,0.0,303.0,322.0,291.7,369,28,341,True,synthetic_extension
+2026-08-14,Friday,Dinner,"Dum Aloo, Cabbage Matar, Daal, Rice, Roti",Dum Aloo,3.7,523,0,0,0,0,None,Normal,32.6,0.0,510.0,478.0,429.6,471,23,448,True,synthetic_extension
+2026-08-15,Saturday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,411,1,1,0,0,Independence Day,Suspended,33.3,0.0,367.0,249.0,325.6,286,13,273,True,synthetic_extension
+2026-08-15,Saturday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Buttermilk, Roti",Kadhi Pakoda,3.8,411,1,1,0,0,Independence Day,Suspended,33.3,0.0,444.0,336.0,416.0,394,27,367,True,synthetic_extension
+2026-08-15,Saturday,High Tea,"Crispy Corn, Tea, Coffee, Milk",Crispy Corn,4.0,411,1,1,0,0,Independence Day,Suspended,33.3,0.0,341.0,249.0,294.4,284,24,260,True,synthetic_extension
+2026-08-15,Saturday,Dinner,"Kadhai Paneer, Daal Makhani, Jeera Rice, Roti, Salad",Kadhai Paneer,4.8,411,1,1,0,0,Independence Day,Suspended,33.3,0.0,448.0,326.0,425.3,362,20,342,True,synthetic_extension
+2026-08-16,Sunday,Breakfast,"Moong Dal Chilla, Chutney, Bread, Butter, Milk",Moong Dal Chilla,3.9,401,1,0,0,0,None,Low,32.7,0.0,273.0,196.0,329.0,207,14,193,True,synthetic_extension
+2026-08-16,Sunday,Lunch,"Malai Pyaz, Sevtamatar, Daal, Rice, Buttermilk, Roti",Malai Pyaz,3.2,401,1,0,0,0,None,Low,32.7,0.0,367.0,401.0,420.4,342,4,338,True,synthetic_extension
+2026-08-16,Sunday,High Tea,"White Dhokla, Green Chutney, Tea, Coffee",White Dhokla,3.6,401,1,0,0,0,None,Low,32.7,0.0,260.0,255.0,296.0,242,20,222,True,synthetic_extension
+2026-08-16,Sunday,Dinner,"Palak Paneer, Daal Makhni, Jeera Rice, Roti",Palak Paneer,4.5,401,1,0,0,0,None,Low,32.7,0.0,342.0,387.0,427.6,395,31,364,True,synthetic_extension
+2026-08-17,Monday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea",Daal Pakwaan,2.6,511,0,0,0,0,None,Normal,31.1,26.1,193.0,364.0,328.6,344,14,330,True,synthetic_extension
+2026-08-17,Monday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti, Salad",Rajma,4.8,511,0,0,0,0,None,Normal,31.1,26.1,338.0,443.0,411.4,493,27,466,True,synthetic_extension
+2026-08-17,Monday,High Tea,"Cutlet, Tea, Coffee, Milk",Cutlet,3.8,511,0,0,0,0,None,Normal,31.1,26.1,222.0,318.0,291.3,311,20,291,True,synthetic_extension
+2026-08-17,Monday,Dinner,"Malai Kofta, Dum Biryani, Boondi Raita, Roti",Malai Kofta,3.6,511,0,0,0,0,None,Normal,31.1,26.1,364.0,415.0,424.3,511,35,476,True,synthetic_extension
+2026-08-18,Tuesday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,488,0,0,0,0,None,Normal,35.2,0.0,330.0,356.0,323.7,353,15,338,True,synthetic_extension
+2026-08-18,Tuesday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Rice, Roti",Honey Chilli Potato,4.7,488,0,0,0,0,None,Normal,35.2,0.0,466.0,361.0,414.7,511,33,478,True,synthetic_extension
+2026-08-18,Tuesday,High Tea,"Aloo Chole Tikki, Tea, Coffee, Milk",Aloo Chole Tikki,4.5,488,0,0,0,0,None,Normal,35.2,0.0,291.0,275.0,287.4,324,15,309,True,synthetic_extension
+2026-08-18,Tuesday,Dinner,"Besan gatta, Lauki Chana, Daal Tadka, Rice, Roti",Besan Gatta,3.3,488,0,0,0,0,None,Normal,35.2,0.0,476.0,418.0,433.0,426,15,411,True,synthetic_extension
+2026-08-19,Wednesday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,497,0,0,0,0,None,Normal,31.2,0.0,338.0,380.0,321.1,389,27,362,True,synthetic_extension
+2026-08-19,Wednesday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti",Soyabean Masala,2.5,497,0,0,0,0,None,Normal,31.2,0.0,478.0,468.0,431.4,427,32,395,True,synthetic_extension
+2026-08-19,Wednesday,High Tea,"Bhel Puri, Tea, Coffee, Milk",Bhel Puri,4.2,497,0,0,0,0,None,Normal,31.2,0.0,309.0,320.0,292.3,328,27,301,True,synthetic_extension
+2026-08-19,Wednesday,Dinner,"Paneer Toofani, Green Rice, Masoor Ki Dal, Roti",Paneer Toofani,4.0,497,0,0,0,0,None,Normal,31.2,0.0,411.0,473.0,432.0,487,29,458,True,synthetic_extension
+2026-08-20,Thursday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,500,0,0,0,0,None,Normal,30.8,0.0,362.0,367.0,318.6,367,8,359,True,synthetic_extension
+2026-08-20,Thursday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,500,0,0,0,0,None,Normal,30.8,0.0,395.0,459.0,421.0,469,35,434,True,synthetic_extension
+2026-08-20,Thursday,High Tea,"Pasta, Tea, Coffee, Milk",Pasta,4.0,500,0,0,0,0,None,Normal,30.8,0.0,301.0,303.0,289.6,307,17,290,True,synthetic_extension
+2026-08-20,Thursday,Dinner,"Daal Baati Churma, Paratha, Aloo Matar, Rice",Daal Baati Churma,3.1,500,0,0,0,0,None,Normal,30.8,0.0,458.0,510.0,429.9,441,21,420,True,synthetic_extension
+2026-08-21,Friday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,500,0,0,0,1,Parichay (Freshers Welcome),High,34.6,0.0,359.0,367.0,317.4,396,27,369,True,synthetic_extension
+2026-08-21,Friday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,500,0,0,0,1,Parichay (Freshers Welcome),High,34.6,0.0,434.0,444.0,417.4,443,22,421,True,synthetic_extension
+2026-08-21,Friday,High Tea,"Samosa, Tea, Coffee, Milk, Chutney",Samosa,4.5,500,0,0,0,1,Parichay (Freshers Welcome),High,34.6,0.0,290.0,341.0,287.7,325,22,303,True,synthetic_extension
+2026-08-21,Friday,Dinner,"Achari Aloo, Kala Chana, Dal, Rice, Sweet, Roti",Achari Aloo,3.5,500,0,0,0,1,Parichay (Freshers Welcome),High,34.6,0.0,420.0,448.0,417.0,467,18,449,True,synthetic_extension
+2026-08-22,Saturday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter",Uttapam,4.7,397,1,0,0,0,None,Low,33.4,7.3,369.0,273.0,317.7,244,24,220,True,synthetic_extension
+2026-08-22,Saturday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,397,1,0,0,0,None,Low,33.4,7.3,421.0,367.0,414.1,334,1,333,True,synthetic_extension
+2026-08-22,Saturday,High Tea,"Dal Vada, Tea, Coffee, Milk",Dal Vada,3.4,397,1,0,0,0,None,Low,33.4,7.3,303.0,260.0,282.3,281,16,265,True,synthetic_extension
+2026-08-22,Saturday,Dinner,"Chole Bhature, Masala Rice, Boondi Raita, Ice Cream, Chicken, Roti",Chole Bhature,4.8,397,1,0,0,0,None,Low,33.4,7.3,449.0,342.0,417.1,367,20,347,True,synthetic_extension
+2026-08-23,Sunday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,442,1,0,0,0,None,Low,32.3,2.7,220.0,193.0,310.1,299,18,281,True,synthetic_extension
+2026-08-23,Sunday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Buttermilk, Roti",Kadhi Pakoda,3.8,442,1,0,0,0,None,Low,32.3,2.7,333.0,338.0,409.3,422,26,396,True,synthetic_extension
+2026-08-23,Sunday,High Tea,"Maggie, Tea, Coffee, Milk",Maggie,4.8,442,1,0,0,0,None,Low,32.3,2.7,265.0,222.0,283.0,328,23,305,True,synthetic_extension
+2026-08-23,Sunday,Dinner,"Matar Paneer, Mix Daal, Jeera Rice, Gulab Jamun, Roti",Matar Paneer,4.8,442,1,0,0,0,None,Low,32.3,2.7,347.0,364.0,417.9,415,17,398,True,synthetic_extension
+2026-08-24,Monday,Breakfast,"Moong Dal Chilla, Chutney, Bread, Butter, Milk",Moong Dal Chilla,3.9,492,0,0,0,0,None,Normal,33.4,11.4,281.0,330.0,322.7,332,6,326,True,synthetic_extension
+2026-08-24,Monday,Lunch,"Malai Pyaz, Sevtamatar, Daal, Rice, Buttermilk, Roti",Malai Pyaz,3.2,492,0,0,0,0,None,Normal,33.4,11.4,396.0,466.0,417.6,448,27,421,True,synthetic_extension
+2026-08-24,Monday,High Tea,"Bread Pakoda, Tea, Coffee, Milk",Bread Pakoda,4.0,492,0,0,0,0,None,Normal,33.4,11.4,305.0,291.0,294.9,331,21,310,True,synthetic_extension
+2026-08-24,Monday,Dinner,"Dum Aloo, Cabbage Matar, Daal, Rice, Roti",Dum Aloo,3.7,492,0,0,0,0,None,Normal,33.4,11.4,398.0,476.0,422.7,484,29,455,True,synthetic_extension
+2026-08-25,Tuesday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea",Daal Pakwaan,2.6,496,0,0,0,0,None,Normal,36.6,0.0,326.0,338.0,322.1,293,11,282,True,synthetic_extension
+2026-08-25,Tuesday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti, Salad",Rajma,4.8,496,0,0,0,0,None,Normal,36.6,0.0,421.0,478.0,411.1,492,27,465,True,synthetic_extension
+2026-08-25,Tuesday,High Tea,"Paani Puri, Tea, Coffee, Milk",Paani Puri,4.3,496,0,0,0,0,None,Normal,36.6,0.0,310.0,309.0,297.6,330,10,320,True,synthetic_extension
+2026-08-25,Tuesday,Dinner,"Kadhai Paneer, Daal Makhani, Jeera Rice, Roti, Salad",Kadhai Paneer,4.8,496,0,0,0,0,None,Normal,36.6,0.0,455.0,411.0,419.7,508,31,477,True,synthetic_extension
+2026-08-26,Wednesday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,503,0,0,0,0,None,Normal,33.0,0.0,282.0,362.0,314.1,407,22,385,True,synthetic_extension
+2026-08-26,Wednesday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Rice, Roti",Honey Chilli Potato,4.7,503,0,0,0,0,None,Normal,33.0,0.0,465.0,395.0,409.3,465,33,432,True,synthetic_extension
+2026-08-26,Wednesday,High Tea,"Crispy Corn, Tea, Coffee, Milk",Crispy Corn,4.0,503,0,0,0,0,None,Normal,33.0,0.0,320.0,301.0,299.1,321,16,305,True,synthetic_extension
+2026-08-26,Wednesday,Dinner,"Palak Paneer, Daal Makhni, Jeera Rice, Roti",Palak Paneer,4.5,503,0,0,0,0,None,Normal,33.0,0.0,477.0,458.0,429.1,497,31,466,True,synthetic_extension
+2026-08-27,Thursday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,477,0,0,0,0,None,Normal,33.0,0.0,385.0,359.0,317.4,354,24,330,True,synthetic_extension
+2026-08-27,Thursday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti",Soyabean Masala,2.5,477,0,0,0,0,None,Normal,33.0,0.0,432.0,434.0,414.6,365,17,348,True,synthetic_extension
+2026-08-27,Thursday,High Tea,"White Dhokla, Green Chutney, Tea, Coffee",White Dhokla,3.6,477,0,0,0,0,None,Normal,33.0,0.0,305.0,290.0,299.7,292,23,269,True,synthetic_extension
+2026-08-27,Thursday,Dinner,"Malai Kofta, Dum Biryani, Boondi Raita, Roti",Malai Kofta,3.6,477,0,0,0,0,None,Normal,33.0,0.0,466.0,420.0,430.3,452,27,425,True,synthetic_extension
+2026-08-28,Friday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,480,0,1,0,0,Raksha Bandhan,Suspended,30.4,0.0,330.0,369.0,313.3,373,28,345,True,synthetic_extension
+2026-08-28,Friday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,480,0,1,0,0,Raksha Bandhan,Suspended,30.4,0.0,348.0,421.0,402.3,447,26,421,True,synthetic_extension
+2026-08-28,Friday,High Tea,"Cutlet, Tea, Coffee, Milk",Cutlet,3.8,480,0,1,0,0,Raksha Bandhan,Suspended,30.4,0.0,269.0,303.0,296.7,304,22,282,True,synthetic_extension
+2026-08-28,Friday,Dinner,"Besan gatta, Lauki Chana, Daal Tadka, Rice, Roti",Besan Gatta,3.3,480,0,1,0,0,Raksha Bandhan,Suspended,30.4,0.0,425.0,449.0,431.0,422,22,400,True,synthetic_extension
+2026-08-29,Saturday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,423,1,0,0,0,None,Low,27.7,36.5,345.0,220.0,309.9,252,12,240,True,synthetic_extension
+2026-08-29,Saturday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,423,1,0,0,0,None,Low,27.7,36.5,421.0,333.0,402.3,383,13,370,True,synthetic_extension
+2026-08-29,Saturday,High Tea,"Aloo Chole Tikki, Tea, Coffee, Milk",Aloo Chole Tikki,4.5,423,1,0,0,0,None,Low,27.7,36.5,282.0,265.0,293.7,325,15,310,True,synthetic_extension
+2026-08-29,Saturday,Dinner,"Paneer Toofani, Green Rice, Masoor Ki Dal, Roti",Paneer Toofani,4.0,423,1,0,0,0,None,Low,27.7,36.5,400.0,347.0,424.0,405,25,380,True,synthetic_extension
+2026-08-30,Sunday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter",Uttapam,4.7,423,1,0,0,0,None,Low,29.0,0.0,240.0,281.0,312.7,267,9,258,True,synthetic_extension
+2026-08-30,Sunday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,423,1,0,0,0,None,Low,29.0,0.0,370.0,396.0,407.6,378,22,356,True,synthetic_extension
+2026-08-30,Sunday,High Tea,"Bhel Puri, Tea, Coffee, Milk",Bhel Puri,4.2,423,1,0,0,0,None,Low,29.0,0.0,310.0,305.0,300.1,278,21,257,True,synthetic_extension
+2026-08-30,Sunday,Dinner,"Daal Baati Churma, Paratha, Aloo Matar, Rice",Daal Baati Churma,3.1,423,1,0,0,0,None,Low,29.0,0.0,380.0,398.0,428.7,342,17,325,True,synthetic_extension
+2026-08-31,Monday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,493,0,0,0,0,None,Normal,29.3,0.0,258.0,326.0,309.4,392,21,371,True,synthetic_extension
+2026-08-31,Monday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Buttermilk, Roti",Kadhi Pakoda,3.8,493,0,0,0,0,None,Normal,29.3,0.0,356.0,421.0,401.9,463,32,431,True,synthetic_extension
+2026-08-31,Monday,High Tea,"Pasta, Tea, Coffee, Milk",Pasta,4.0,493,0,0,0,0,None,Normal,29.3,0.0,257.0,310.0,293.3,327,26,301,True,synthetic_extension
+2026-08-31,Monday,Dinner,"Achari Aloo, Kala Chana, Dal, Rice, Sweet, Roti",Achari Aloo,3.5,493,0,0,0,0,None,Normal,29.3,0.0,325.0,455.0,418.3,473,28,445,True,synthetic_extension
+2026-09-01,Tuesday,Breakfast,"Moong Dal Chilla, Chutney, Bread, Butter, Milk",Moong Dal Chilla,3.9,521,0,0,0,0,None,Normal,28.1,0.0,371.0,282.0,315.9,372,21,351,True,synthetic_extension
+2026-09-01,Tuesday,Lunch,"Malai Pyaz, Sevtamatar, Daal, Rice, Buttermilk, Roti",Malai Pyaz,3.2,521,0,0,0,0,None,Normal,28.1,0.0,431.0,465.0,403.3,418,14,404,True,synthetic_extension
+2026-09-01,Tuesday,High Tea,"Samosa, Tea, Coffee, Milk, Chutney",Samosa,4.5,521,0,0,0,0,None,Normal,28.1,0.0,301.0,320.0,292.0,318,17,301,True,synthetic_extension
+2026-09-01,Tuesday,Dinner,"Chole Bhature, Masala Rice, Boondi Raita, Ice Cream, Chicken, Roti",Chole Bhature,4.8,521,0,0,0,0,None,Normal,28.1,0.0,445.0,477.0,416.9,517,22,495,True,synthetic_extension
+2026-09-02,Wednesday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea",Daal Pakwaan,2.6,487,0,0,0,0,None,Normal,30.9,0.0,351.0,385.0,325.7,311,17,294,True,synthetic_extension
+2026-09-02,Wednesday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti, Salad",Rajma,4.8,487,0,0,0,0,None,Normal,30.9,0.0,404.0,432.0,394.6,458,17,441,True,synthetic_extension
+2026-09-02,Wednesday,High Tea,"Dal Vada, Tea, Coffee, Milk",Dal Vada,3.4,487,0,0,0,0,None,Normal,30.9,0.0,301.0,305.0,289.3,257,13,244,True,synthetic_extension
+2026-09-02,Wednesday,Dinner,"Matar Paneer, Mix Daal, Jeera Rice, Gulab Jamun, Roti",Matar Paneer,4.8,487,0,0,0,0,None,Normal,30.9,0.0,495.0,466.0,419.4,469,13,456,True,synthetic_extension
+2026-09-03,Thursday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,520,0,0,0,0,None,Normal,26.3,0.0,294.0,330.0,312.7,410,12,398,True,synthetic_extension
+2026-09-03,Thursday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Rice, Roti",Honey Chilli Potato,4.7,520,0,0,0,0,None,Normal,26.3,0.0,441.0,348.0,395.9,502,20,482,True,synthetic_extension
+2026-09-03,Thursday,High Tea,"Maggie, Tea, Coffee, Milk",Maggie,4.8,520,0,0,0,0,None,Normal,26.3,0.0,244.0,269.0,280.6,362,21,341,True,synthetic_extension
+2026-09-03,Thursday,Dinner,"Dum Aloo, Cabbage Matar, Daal, Rice, Roti",Dum Aloo,3.7,520,0,0,0,0,None,Normal,26.3,0.0,456.0,425.0,418.0,443,27,416,True,synthetic_extension
+2026-09-04,Friday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,501,0,1,0,0,Janmashtami,Suspended,27.2,0.0,398.0,345.0,322.4,405,17,388,True,synthetic_extension
+2026-09-04,Friday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti",Soyabean Masala,2.5,501,0,1,0,0,Janmashtami,Suspended,27.2,0.0,482.0,421.0,415.0,411,25,386,True,synthetic_extension
+2026-09-04,Friday,High Tea,"Bread Pakoda, Tea, Coffee, Milk",Bread Pakoda,4.0,501,0,1,0,0,Janmashtami,Suspended,27.2,0.0,341.0,282.0,290.9,348,14,334,True,synthetic_extension
+2026-09-04,Friday,Dinner,"Kadhai Paneer, Daal Makhani, Jeera Rice, Roti, Salad",Kadhai Paneer,4.8,501,0,1,0,0,Janmashtami,Suspended,27.2,0.0,416.0,400.0,416.7,528,38,490,True,synthetic_extension
+2026-09-05,Saturday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,441,1,0,0,0,None,Low,30.1,0.0,388.0,240.0,328.6,248,8,240,True,synthetic_extension
+2026-09-05,Saturday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,441,1,0,0,0,None,Low,30.1,0.0,386.0,370.0,410.0,448,36,412,True,synthetic_extension
+2026-09-05,Saturday,High Tea,"Paani Puri, Tea, Coffee, Milk",Paani Puri,4.3,441,1,0,0,0,None,Low,30.1,0.0,334.0,310.0,298.3,307,15,292,True,synthetic_extension
+2026-09-05,Saturday,Dinner,"Palak Paneer, Daal Makhni, Jeera Rice, Roti",Palak Paneer,4.5,441,1,0,0,0,None,Low,30.1,0.0,490.0,380.0,429.6,405,17,388,True,synthetic_extension
+2026-09-06,Sunday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,430,1,0,0,0,None,Low,28.9,7.8,240.0,258.0,328.6,269,11,258,True,synthetic_extension
+2026-09-06,Sunday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,430,1,0,0,0,None,Low,28.9,7.8,412.0,356.0,416.0,388,26,362,True,synthetic_extension
+2026-09-06,Sunday,High Tea,"Crispy Corn, Tea, Coffee, Milk",Crispy Corn,4.0,430,1,0,0,0,None,Low,28.9,7.8,292.0,257.0,295.7,261,15,246,True,synthetic_extension
+2026-09-06,Sunday,Dinner,"Malai Kofta, Dum Biryani, Boondi Raita, Roti",Malai Kofta,3.6,430,1,0,0,0,None,Low,28.9,7.8,388.0,325.0,430.7,400,16,384,True,synthetic_extension
+2026-09-07,Monday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter",Uttapam,4.7,505,0,0,0,0,None,Normal,27.0,0.0,258.0,371.0,328.6,417,22,395,True,synthetic_extension
+2026-09-07,Monday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,505,0,0,0,0,None,Normal,27.0,0.0,362.0,431.0,416.9,433,15,418,True,synthetic_extension
+2026-09-07,Monday,High Tea,"White Dhokla, Green Chutney, Tea, Coffee",White Dhokla,3.6,505,0,0,0,0,None,Normal,27.0,0.0,246.0,301.0,294.1,296,14,282,True,synthetic_extension
+2026-09-07,Monday,Dinner,"Besan gatta, Lauki Chana, Daal Tadka, Rice, Roti",Besan Gatta,3.3,505,0,0,0,0,None,Normal,27.0,0.0,384.0,445.0,439.1,446,15,431,True,synthetic_extension
+2026-09-08,Tuesday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,484,0,0,0,0,None,Normal,28.1,0.0,395.0,351.0,332.0,354,25,329,True,synthetic_extension
+2026-09-08,Tuesday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Buttermilk, Roti",Kadhi Pakoda,3.8,484,0,0,0,0,None,Normal,28.1,0.0,418.0,404.0,415.0,467,33,434,True,synthetic_extension
+2026-09-08,Tuesday,High Tea,"Cutlet, Tea, Coffee, Milk",Cutlet,3.8,484,0,0,0,0,None,Normal,28.1,0.0,282.0,301.0,291.4,289,17,272,True,synthetic_extension
+2026-09-08,Tuesday,Dinner,"Paneer Toofani, Green Rice, Masoor Ki Dal, Roti",Paneer Toofani,4.0,484,0,0,0,0,None,Normal,28.1,0.0,431.0,495.0,437.1,457,30,427,True,synthetic_extension
+2026-09-09,Wednesday,Breakfast,"Moong Dal Chilla, Chutney, Bread, Butter, Milk",Moong Dal Chilla,3.9,500,0,0,0,0,None,Normal,28.4,0.0,329.0,294.0,328.9,374,22,352,True,synthetic_extension
+2026-09-09,Wednesday,Lunch,"Malai Pyaz, Sevtamatar, Daal, Rice, Buttermilk, Roti",Malai Pyaz,3.2,500,0,0,0,0,None,Normal,28.4,0.0,434.0,441.0,419.3,471,30,441,True,synthetic_extension
+2026-09-09,Wednesday,High Tea,"Aloo Chole Tikki, Tea, Coffee, Milk",Aloo Chole Tikki,4.5,500,0,0,0,0,None,Normal,28.4,0.0,272.0,244.0,287.3,321,15,306,True,synthetic_extension
+2026-09-09,Wednesday,Dinner,"Daal Baati Churma, Paratha, Aloo Matar, Rice",Daal Baati Churma,3.1,500,0,0,0,0,None,Normal,28.4,0.0,427.0,456.0,427.4,442,22,420,True,synthetic_extension
+2026-09-10,Thursday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea",Daal Pakwaan,2.6,486,0,0,0,0,None,Normal,25.5,0.0,352.0,398.0,337.1,305,19,286,True,synthetic_extension
+2026-09-10,Thursday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti, Salad",Rajma,4.8,486,0,0,0,0,None,Normal,25.5,0.0,441.0,482.0,419.3,460,24,436,True,synthetic_extension
+2026-09-10,Thursday,High Tea,"Bhel Puri, Tea, Coffee, Milk",Bhel Puri,4.2,486,0,0,0,0,None,Normal,25.5,0.0,306.0,341.0,296.1,320,22,298,True,synthetic_extension
+2026-09-10,Thursday,Dinner,"Achari Aloo, Kala Chana, Dal, Rice, Sweet, Roti",Achari Aloo,3.5,486,0,0,0,0,None,Normal,25.5,0.0,420.0,416.0,422.3,410,18,392,True,synthetic_extension
+2026-09-11,Friday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,500,0,0,0,0,None,Normal,28.6,0.0,286.0,388.0,321.1,410,25,385,True,synthetic_extension
+2026-09-11,Friday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Rice, Roti",Honey Chilli Potato,4.7,500,0,0,0,0,None,Normal,28.6,0.0,436.0,386.0,412.7,482,22,460,True,synthetic_extension
+2026-09-11,Friday,High Tea,"Pasta, Tea, Coffee, Milk",Pasta,4.0,500,0,0,0,0,None,Normal,28.6,0.0,298.0,334.0,290.0,277,15,262,True,synthetic_extension
+2026-09-11,Friday,Dinner,"Chole Bhature, Masala Rice, Boondi Raita, Ice Cream, Chicken, Roti",Chole Bhature,4.8,500,0,0,0,0,None,Normal,28.6,0.0,392.0,490.0,418.9,499,28,471,True,synthetic_extension
+2026-09-12,Saturday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,439,1,0,0,0,None,Low,27.8,0.0,385.0,240.0,320.7,270,18,252,True,synthetic_extension
+2026-09-12,Saturday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti",Soyabean Masala,2.5,439,1,0,0,0,None,Low,27.8,0.0,460.0,412.0,423.3,355,15,340,True,synthetic_extension
+2026-09-12,Saturday,High Tea,"Samosa, Tea, Coffee, Milk, Chutney",Samosa,4.5,439,1,0,0,0,None,Low,27.8,0.0,262.0,292.0,279.7,287,17,270,True,synthetic_extension
+2026-09-12,Saturday,Dinner,"Matar Paneer, Mix Daal, Jeera Rice, Gulab Jamun, Roti",Matar Paneer,4.8,439,1,0,0,0,None,Low,27.8,0.0,471.0,388.0,416.1,430,26,404,True,synthetic_extension
+2026-09-13,Sunday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,413,1,0,0,0,None,Low,31.1,0.0,252.0,258.0,322.4,280,12,268,True,synthetic_extension
+2026-09-13,Sunday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,413,1,0,0,0,None,Low,31.1,0.0,340.0,362.0,413.0,393,26,367,True,synthetic_extension
+2026-09-13,Sunday,High Tea,"Dal Vada, Tea, Coffee, Milk",Dal Vada,3.4,413,1,0,0,0,None,Low,31.1,0.0,270.0,246.0,276.6,249,14,235,True,synthetic_extension
+2026-09-13,Sunday,Dinner,"Dum Aloo, Cabbage Matar, Daal, Rice, Roti",Dum Aloo,3.7,413,1,0,0,0,None,Low,31.1,0.0,404.0,384.0,418.4,375,33,342,True,synthetic_extension
+2026-09-14,Monday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,508,0,0,0,1,Engineers Day,High,32.0,0.0,268.0,395.0,323.9,371,19,352,True,synthetic_extension
+2026-09-14,Monday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,508,0,0,0,1,Engineers Day,High,32.0,0.0,367.0,418.0,413.7,474,35,439,True,synthetic_extension
+2026-09-14,Monday,High Tea,"Maggie, Tea, Coffee, Milk",Maggie,4.8,508,0,0,0,1,Engineers Day,High,32.0,0.0,235.0,282.0,275.0,327,1,326,True,synthetic_extension
+2026-09-14,Monday,Dinner,"Kadhai Paneer, Daal Makhani, Jeera Rice, Roti, Salad",Kadhai Paneer,4.8,508,0,0,0,1,Engineers Day,High,32.0,0.0,342.0,431.0,412.4,462,28,434,True,synthetic_extension
+2026-09-15,Tuesday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter",Uttapam,4.7,490,0,0,0,1,Engineers Day,High,29.9,0.0,352.0,329.0,317.7,386,24,362,True,synthetic_extension
+2026-09-15,Tuesday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,490,0,0,0,1,Engineers Day,High,29.9,0.0,439.0,434.0,416.7,456,28,428,True,synthetic_extension
+2026-09-15,Tuesday,High Tea,"Bread Pakoda, Tea, Coffee, Milk",Bread Pakoda,4.0,490,0,0,0,1,Engineers Day,High,29.9,0.0,326.0,272.0,281.3,313,22,291,True,synthetic_extension
+2026-09-15,Tuesday,Dinner,"Palak Paneer, Daal Makhni, Jeera Rice, Roti",Palak Paneer,4.5,490,0,0,0,1,Engineers Day,High,29.9,0.0,434.0,427.0,412.9,484,20,464,True,synthetic_extension
+2026-09-16,Wednesday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,509,0,0,0,0,None,Normal,28.8,0.0,362.0,352.0,322.4,385,20,365,True,synthetic_extension
+2026-09-16,Wednesday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Buttermilk, Roti",Kadhi Pakoda,3.8,509,0,0,0,0,None,Normal,28.8,0.0,428.0,441.0,415.9,466,27,439,True,synthetic_extension
+2026-09-16,Wednesday,High Tea,"Paani Puri, Tea, Coffee, Milk",Paani Puri,4.3,509,0,0,0,0,None,Normal,28.8,0.0,291.0,306.0,284.0,353,28,325,True,synthetic_extension
+2026-09-16,Wednesday,Dinner,"Malai Kofta, Dum Biryani, Boondi Raita, Roti",Malai Kofta,3.6,509,0,0,0,0,None,Normal,28.8,0.0,464.0,420.0,418.1,475,34,441,True,synthetic_extension
+2026-09-17,Thursday,Breakfast,"Moong Dal Chilla, Chutney, Bread, Butter, Milk",Moong Dal Chilla,3.9,512,0,0,0,0,None,Normal,28.5,0.0,365.0,286.0,324.3,413,27,386,True,synthetic_extension
+2026-09-17,Thursday,Lunch,"Malai Pyaz, Sevtamatar, Daal, Rice, Buttermilk, Roti",Malai Pyaz,3.2,512,0,0,0,0,None,Normal,28.5,0.0,439.0,436.0,415.6,463,27,436,True,synthetic_extension
+2026-09-17,Thursday,High Tea,"Crispy Corn, Tea, Coffee, Milk",Crispy Corn,4.0,512,0,0,0,0,None,Normal,28.5,0.0,325.0,298.0,286.7,324,15,309,True,synthetic_extension
+2026-09-17,Thursday,Dinner,"Besan gatta, Lauki Chana, Daal Tadka, Rice, Roti",Besan Gatta,3.3,512,0,0,0,0,None,Normal,28.5,0.0,441.0,392.0,421.1,462,23,439,True,synthetic_extension
+2026-09-18,Friday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea",Daal Pakwaan,2.6,505,0,0,0,0,None,Normal,28.3,0.0,386.0,385.0,338.6,335,15,320,True,synthetic_extension
+2026-09-18,Friday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti, Salad",Rajma,4.8,505,0,0,0,0,None,Normal,28.3,0.0,436.0,460.0,415.6,468,19,449,True,synthetic_extension
+2026-09-18,Friday,High Tea,"White Dhokla, Green Chutney, Tea, Coffee",White Dhokla,3.6,505,0,0,0,0,None,Normal,28.3,0.0,309.0,262.0,288.3,317,22,295,True,synthetic_extension
+2026-09-18,Friday,Dinner,"Paneer Toofani, Green Rice, Masoor Ki Dal, Roti",Paneer Toofani,4.0,505,0,0,0,0,None,Normal,28.3,0.0,439.0,471.0,427.9,495,30,465,True,synthetic_extension
+2026-09-19,Saturday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,430,1,0,0,0,None,Low,25.1,0.0,320.0,252.0,329.3,294,14,280,True,synthetic_extension
+2026-09-19,Saturday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Rice, Roti",Honey Chilli Potato,4.7,430,1,0,0,0,None,Low,25.1,0.0,449.0,340.0,414.0,426,35,391,True,synthetic_extension
+2026-09-19,Saturday,High Tea,"Cutlet, Tea, Coffee, Milk",Cutlet,3.8,430,1,0,0,0,None,Low,25.1,0.0,295.0,270.0,293.0,273,15,258,True,synthetic_extension
+2026-09-19,Saturday,Dinner,"Daal Baati Churma, Paratha, Aloo Matar, Rice",Daal Baati Churma,3.1,430,1,0,0,0,None,Low,25.1,0.0,465.0,404.0,427.0,373,20,353,True,synthetic_extension
+2026-09-20,Sunday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,440,1,0,0,0,None,Low,27.5,0.0,280.0,268.0,333.3,272,17,255,True,synthetic_extension
+2026-09-20,Sunday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti",Soyabean Masala,2.5,440,1,0,0,0,None,Low,27.5,0.0,391.0,367.0,421.3,407,30,377,True,synthetic_extension
+2026-09-20,Sunday,High Tea,"Aloo Chole Tikki, Tea, Coffee, Milk",Aloo Chole Tikki,4.5,440,1,0,0,0,None,Low,27.5,0.0,258.0,235.0,291.3,300,17,283,True,synthetic_extension
+2026-09-20,Sunday,Dinner,"Achari Aloo, Kala Chana, Dal, Rice, Sweet, Roti",Achari Aloo,3.5,440,1,0,0,0,None,Low,27.5,0.0,353.0,342.0,419.7,409,33,376,True,synthetic_extension
+2026-09-21,Monday,Breakfast,"Moong Daal Chilla, White/Brown Bread, Butter, Jam, Cornflakes, Milk, Tea, Coffee, Fruits",Moong Dal Chilla,3.9,519,0,0,1,0,Mid Term Exams,Exam,27.8,2.0,255.0,352.0,331.4,407,22,385,True,official_signed_menu
+2026-09-21,Monday,Lunch,"Veg Kolapuri, Rajma, Dahi, Rice, Rasam, Salad, Papad, Roti, Pickle",Rajma,4.8,519,0,0,1,0,Mid Term Exams,Exam,27.8,2.0,377.0,439.0,422.7,503,24,479,True,official_signed_menu
+2026-09-21,Monday,High Tea,"Bread Pakoda, Tea, Coffee, Milk, Chutney",Bread Pakoda,4.0,519,0,0,1,0,Mid Term Exams,Exam,27.8,2.0,283.0,326.0,298.1,413,37,376,True,official_signed_menu
+2026-09-21,Monday,Dinner,"Kadhai Paneer, Daal Makhni, Coriander Tadka Rice, Roti, Salad",Kadhai Paneer,4.8,519,0,0,1,0,Mid Term Exams,Exam,27.8,2.0,376.0,434.0,424.6,552,38,514,True,official_signed_menu
+2026-09-22,Tuesday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk, Tea, Fruits",Idli Sambhar,4.2,504,0,0,1,0,Mid Term Exams,Exam,29.2,0.0,385.0,362.0,336.1,397,19,378,True,official_signed_menu
+2026-09-22,Tuesday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti, Salad",Soyabean Masala,2.5,504,0,0,1,0,Mid Term Exams,Exam,29.2,0.0,479.0,428.0,428.4,449,25,424,True,official_signed_menu
+2026-09-22,Tuesday,High Tea,"Khaman, Green Chutney, Tea, Coffee",Khaman,3.9,504,0,0,1,0,Mid Term Exams,Exam,29.2,0.0,376.0,291.0,305.3,373,29,344,True,official_signed_menu
+2026-09-22,Tuesday,Dinner,"Malai Kofta, Dum Biryani, Boondi Raita, Roti, Salad",Malai Kofta,3.6,504,0,0,1,0,Mid Term Exams,Exam,29.2,0.0,514.0,464.0,436.0,512,31,481,True,official_signed_menu
+2026-09-23,Wednesday,Breakfast,"Aloo Pyaz Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,521,0,0,1,0,Mid Term Exams,Exam,29.9,0.0,378.0,365.0,338.4,415,27,388,True,official_signed_menu
+2026-09-23,Wednesday,Lunch,"Kurkure Bhindi, Moong Masala, Daal, Rice, Jaljeera, Roti",Kurkure Bhindi,3.4,521,0,0,1,0,Mid Term Exams,Exam,29.9,0.0,424.0,439.0,427.9,488,27,461,True,official_signed_menu
+2026-09-23,Wednesday,High Tea,"Veg Noodles, Tea, Coffee, Milk",Veg Noodles,3.8,521,0,0,1,0,Mid Term Exams,Exam,29.9,0.0,344.0,325.0,312.9,338,13,325,True,official_signed_menu
+2026-09-23,Wednesday,Dinner,"Matar Paneer, Mix Daal, Jeera Rice, Moong Dal Halwa, Roti",Matar Paneer,4.8,521,0,0,1,0,Mid Term Exams,Exam,29.9,0.0,481.0,441.0,438.4,525,22,503,True,official_signed_menu
+2026-09-24,Thursday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk, Tea",Methi Thepla,4.3,514,0,0,1,0,Mid Term Exams,Exam,27.7,0.0,388.0,386.0,341.7,431,19,412,True,official_signed_menu
+2026-09-24,Thursday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Sewaiya Kheer, Salad",Aloo Chole Puri,4.2,514,0,0,1,0,Mid Term Exams,Exam,27.7,0.0,461.0,436.0,431.0,481,25,456,True,official_signed_menu
+2026-09-24,Thursday,High Tea,"Bhelpuri, Tea, Coffee, Milk",Bhel Puri,4.2,514,0,0,1,0,Mid Term Exams,Exam,27.7,0.0,325.0,309.0,312.9,361,24,337,True,official_signed_menu
+2026-09-24,Thursday,Dinner,"Besan gatta, Lauki Chana, Daal Tadka, Rice, Roti",Besan Gatta,3.3,514,0,0,1,0,Mid Term Exams,Exam,27.7,0.0,503.0,439.0,447.3,498,41,457,True,official_signed_menu
+2026-09-25,Friday,Breakfast,"Veg Upma, Coconut Chutney, Bread, Butter, Milk, Tea",Veg Upma,4.0,492,0,0,0,0,None,Normal,24.8,0.0,412.0,320.0,345.4,365,14,351,True,official_signed_menu
+2026-09-25,Friday,Lunch,"Honey Chilli Potato, Dahi Tadka, Daal, Rice, Roti",Honey Chilli Potato,4.7,492,0,0,0,0,None,Normal,24.8,0.0,456.0,449.0,433.9,505,32,473,True,official_signed_menu
+2026-09-25,Friday,High Tea,"Pasta, Tea, Coffee, Milk",Pasta,4.0,492,0,0,0,0,None,Normal,24.8,0.0,337.0,295.0,316.9,305,18,287,True,official_signed_menu
+2026-09-25,Friday,Dinner,"Aloo Palak, White Matar, Daal, Rice, Boondi, Egg Curry, Roti",Aloo Palak,3.4,492,0,0,0,0,None,Normal,24.8,0.0,457.0,465.0,449.9,467,26,441,True,official_signed_menu
+2026-09-26,Saturday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,425,1,0,0,0,None,Low,26.9,0.0,351.0,280.0,349.9,263,27,236,True,official_signed_menu
+2026-09-26,Saturday,Lunch,"Malai Pyaz, Sevtamatar, Daal, Rice, Buttermilk, Roti",Malai Pyaz,3.2,425,1,0,0,0,None,Low,26.9,0.0,473.0,391.0,437.3,363,10,353,True,official_signed_menu
+2026-09-26,Saturday,High Tea,"Samosa, Tea, Coffee, Milk",Samosa,4.5,425,1,0,0,0,None,Low,26.9,0.0,287.0,258.0,315.7,271,15,256,True,official_signed_menu
+2026-09-26,Saturday,Dinner,"Shahi Paneer, Daal Makhani, Jeera Rice, Roti",Kadhai Paneer,4.8,425,1,0,0,0,None,Low,26.9,0.0,441.0,353.0,446.4,389,23,366,True,official_signed_menu
+2026-09-27,Sunday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,445,1,0,0,0,None,Low,29.8,0.0,236.0,255.0,343.6,284,5,279,True,official_signed_menu
+2026-09-27,Sunday,Lunch,"Kadhi Pakoda, Stuffed Tomato, Rice, Rasam, Rooafza, Roti",Kadhi Pakoda,3.8,445,1,0,0,0,None,Low,29.8,0.0,353.0,377.0,431.9,406,18,388,True,official_signed_menu
+2026-09-27,Sunday,High Tea,"Corn Chat, Tea, Coffee, Milk",Crispy Corn,4.0,445,1,0,0,0,None,Low,29.8,0.0,256.0,283.0,315.4,312,26,286,True,official_signed_menu
+2026-09-27,Sunday,Dinner,"Chole Bhature, Masala Rice, Veg Raita, Vanilla Ice Cream, Chicken, Roti",Chole Bhature,4.8,445,1,0,0,0,None,Low,29.8,0.0,366.0,376.0,448.3,450,17,433,True,official_signed_menu
+2026-09-28,Monday,Breakfast,"Aloo Pyaz Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,481,0,0,0,0,None,Normal,31.7,0.0,279.0,385.0,347.0,373,14,359,True,official_signed_menu
+2026-09-28,Monday,Lunch,"Bhindi Do Pyaza, Kale Chane, Daal, Rice, Nimbupaani, Roti",Bhindi Do Pyaza,3.5,481,0,0,0,0,None,Normal,31.7,0.0,388.0,479.0,433.4,421,28,393,True,official_signed_menu
+2026-09-28,Monday,High Tea,"Daal Vade, Tea, Coffee, Milk",Dal Vada,3.4,481,0,0,0,0,None,Normal,31.7,0.0,286.0,376.0,315.9,295,13,282,True,official_signed_menu
+2026-09-28,Monday,Dinner,"Palak Paneer, Daal Makhni, Jeera Rice, Roti",Palak Paneer,4.5,481,0,0,0,0,None,Normal,31.7,0.0,433.0,514.0,456.4,415,9,406,True,official_signed_menu
+2026-09-29,Tuesday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,519,0,0,0,0,None,Normal,25.0,0.0,359.0,378.0,343.3,412,28,384,True,official_signed_menu
+2026-09-29,Tuesday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti",Rajma,4.8,519,0,0,0,0,None,Normal,25.0,0.0,393.0,424.0,421.1,508,23,485,True,official_signed_menu
+2026-09-29,Tuesday,High Tea,"Aloo Matar Sandwich, Tea, Coffee, Milk",Aloo Matar Sandwich,3.8,519,0,0,0,0,None,Normal,25.0,0.0,282.0,344.0,302.4,321,9,312,True,official_signed_menu
+2026-09-29,Tuesday,Dinner,"Dum Aloo, Cabbage Matar, Daal, Rice, Roti",Dum Aloo,3.7,519,0,0,0,0,None,Normal,25.0,0.0,406.0,481.0,441.0,472,22,450,True,official_signed_menu
+2026-09-30,Wednesday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea, Fruits",Daal Pakwaan,2.6,509,0,0,0,0,None,Normal,29.0,0.0,384.0,388.0,344.1,364,30,334,True,official_signed_menu
+2026-09-30,Wednesday,Lunch,"Aloo Capsicum, Lobhia Masala, Daal, Rice, Buttermilk, Roti",Lobia Masala,3.0,509,0,0,0,0,None,Normal,29.0,0.0,485.0,461.0,429.9,451,26,425,True,official_signed_menu
+2026-09-30,Wednesday,High Tea,"Maggie, Tea, Coffee, Milk",Maggie,4.8,509,0,0,0,0,None,Normal,29.0,0.0,312.0,325.0,297.9,341,22,319,True,official_signed_menu
+2026-09-30,Wednesday,Dinner,"Matar Paneer, Mix Daal, Jeera Rice, Gulab Jamun, Egg Curry, Roti",Matar Paneer,4.8,509,0,0,0,0,None,Normal,29.0,0.0,450.0,503.0,436.6,507,29,478,True,official_signed_menu
+2026-10-01,Thursday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,499,0,0,0,0,None,Normal,27.9,0.0,334.0,412.0,336.4,399,27,372,True,official_signed_menu
+2026-10-01,Thursday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,499,0,0,0,0,None,Normal,27.9,0.0,425.0,456.0,424.7,474,31,443,True,official_signed_menu
+2026-10-01,Thursday,High Tea,"Aloo Tikki Chaat, Tea, Coffee, Milk",Aloo Chole Tikki,4.5,499,0,0,0,0,None,Normal,27.9,0.0,319.0,337.0,297.0,343,24,319,True,official_signed_menu
+2026-10-01,Thursday,Dinner,"Besan gatta, Lauki Chana, Daal Tadka, Rice, Roti",Besan Gatta,3.3,499,0,0,0,0,None,Normal,27.9,0.0,478.0,457.0,433.0,480,28,452,True,official_signed_menu
+2026-10-02,Friday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter, Milk",Uttapam,4.7,523,0,1,0,0,Gandhi Jayanti,Suspended,27.9,0.1,372.0,351.0,330.7,401,16,385,True,official_signed_menu
+2026-10-02,Friday,Lunch,"Honey Chilli Potato, Sevtamatar, Daal, Rice, Nimbupaani, Roti",Honey Chilli Potato,4.7,523,0,1,0,0,Gandhi Jayanti,Suspended,27.9,0.1,443.0,473.0,422.9,504,21,483,True,official_signed_menu
+2026-10-02,Friday,High Tea,"Vada Paav, Tea, Coffee, Milk",Vada Paav,4.0,523,0,1,0,0,Gandhi Jayanti,Suspended,27.9,0.1,319.0,287.0,294.4,326,21,305,True,official_signed_menu
+2026-10-02,Friday,Dinner,"Daal Baati Churma, Paratha, Aloo Matar, Rice",Daal Baati Churma,3.1,523,0,1,0,0,Gandhi Jayanti,Suspended,27.9,0.1,452.0,441.0,432.3,454,21,433,True,official_signed_menu
+2026-10-03,Saturday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,402,1,0,0,0,None,Low,29.5,0.0,385.0,236.0,335.6,227,14,213,True,official_signed_menu
+2026-10-03,Saturday,Lunch,"Rajma, Mix Veg, Rice, Curd, Rasam, Roti",Rajma,4.8,402,1,0,0,0,None,Low,29.5,0.0,483.0,353.0,424.3,395,21,374,True,official_signed_menu
+2026-10-03,Saturday,High Tea,"White Dhokla, Green Chutney, Tea, Coffee",White Dhokla,3.6,402,1,0,0,0,None,Low,29.5,0.0,305.0,256.0,297.0,206,0,206,True,official_signed_menu
+2026-10-03,Saturday,Dinner,"Kadhai Paneer, Daal Makhani, Jeera Rice, Roti",Kadhai Paneer,4.8,402,1,0,0,0,None,Low,29.5,0.0,433.0,366.0,431.1,367,22,345,True,official_signed_menu
+2026-10-04,Sunday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter",Masala Dosa,4.9,463,1,0,0,0,None,Low,29.7,0.0,213.0,279.0,332.3,312,23,289,True,official_signed_menu
+2026-10-04,Sunday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Rooafza, Roti",Kadhi Pakoda,3.8,463,1,0,0,0,None,Low,29.7,0.0,374.0,388.0,427.3,402,14,388,True,official_signed_menu
+2026-10-04,Sunday,High Tea,"Paani Puri, Tea, Coffee, Milk",Paani Puri,4.3,463,1,0,0,0,None,Low,29.7,0.0,206.0,286.0,289.9,311,11,300,True,official_signed_menu
+2026-10-04,Sunday,Dinner,"Chole Bhature, Masala Rice, Boondi Raita, Strawberry Ice Cream, Chicken, Roti",Chole Bhature,4.8,463,1,0,0,0,None,Low,29.7,0.0,345.0,433.0,428.1,442,18,424,True,official_signed_menu
+2026-10-05,Monday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,506,0,0,0,0,None,Normal,30.6,0.0,289.0,359.0,333.7,429,40,389,True,official_signed_menu
+2026-10-05,Monday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,506,0,0,0,0,None,Normal,30.6,0.0,388.0,393.0,427.3,437,26,411,True,official_signed_menu
+2026-10-05,Monday,High Tea,"Dal Vada, Tea, Coffee, Milk",Dal Vada,3.4,506,0,0,0,0,None,Normal,30.6,0.0,300.0,282.0,291.9,288,23,265,True,official_signed_menu
+2026-10-05,Monday,Dinner,"Achari Aloo, Kala Chana, Dal, Rice, Rasgulla, Roti",Achari Aloo,3.5,506,0,0,0,0,None,Normal,30.6,0.0,424.0,406.0,426.9,478,33,445,True,official_signed_menu
+2026-10-06,Tuesday,Breakfast,"Uttapam, Sambhar, Chutney, Bread, Butter, Milk",Uttapam,4.7,505,0,0,0,0,None,Normal,30.0,0.0,389.0,384.0,338.0,411,22,389,True,official_signed_menu
+2026-10-06,Tuesday,Lunch,"Rajma, Veg Kofta, Rice, Curd, Rasam, Roti",Rajma,4.8,505,0,0,0,0,None,Normal,30.0,0.0,411.0,485.0,429.9,495,32,463,True,official_signed_menu
+2026-10-06,Tuesday,High Tea,"Crispy Corn, Tea, Coffee, Milk",Crispy Corn,4.0,505,0,0,0,0,None,Normal,30.0,0.0,265.0,312.0,289.4,322,17,305,True,official_signed_menu
+2026-10-06,Tuesday,Dinner,"Mutter Masala, Jeera Rice, Mix Dal, Roti",Mutter Masala,3.5,505,0,0,0,0,None,Normal,30.0,0.0,445.0,450.0,432.4,487,39,448,True,official_signed_menu
+2026-10-07,Wednesday,Breakfast,"Poha, Bread, Butter, Milk, Tea, Fruits",Poha,4.7,506,0,0,0,0,None,Normal,26.3,0.0,389.0,334.0,338.7,397,30,367,True,official_signed_menu
+2026-10-07,Wednesday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,506,0,0,0,0,None,Normal,26.3,0.0,463.0,425.0,426.7,462,40,422,True,official_signed_menu
+2026-10-07,Wednesday,High Tea,"Bhel Puri, Tea, Coffee, Milk",Bhel Puri,4.2,506,0,0,0,0,None,Normal,26.3,0.0,305.0,319.0,288.4,296,8,288,True,official_signed_menu
+2026-10-07,Wednesday,Dinner,"Bhindi Do Pyaza, Dal Tadka, Tomato Rice, Egg Curry, Fruit Custard, Roti",Bhindi Do Pyaza,3.5,506,0,0,0,0,None,Normal,26.3,0.0,448.0,478.0,432.1,477,22,455,True,official_signed_menu
+2026-10-08,Thursday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,521,0,0,0,0,None,Normal,27.4,0.0,367.0,372.0,343.4,400,28,372,True,official_signed_menu
+2026-10-08,Thursday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Nimbupani, Roti",Honey Chilli Potato,4.7,521,0,0,0,0,None,Normal,27.4,0.0,422.0,443.0,426.3,512,31,481,True,official_signed_menu
+2026-10-08,Thursday,High Tea,"Aloo Chole Tikki, Tea, Coffee, Milk",Aloo Chole Tikki,4.5,521,0,0,0,0,None,Normal,27.4,0.0,288.0,319.0,284.0,342,13,329,True,official_signed_menu
+2026-10-08,Thursday,Dinner,"Kadhai Paneer, Dal Makhani, Veg Biryani, Roti",Kadhai Paneer,4.8,521,0,0,0,0,None,Normal,27.4,0.0,455.0,452.0,428.9,545,42,503,True,official_signed_menu
+2026-10-09,Friday,Breakfast,"Moong Dal Chilla, Peanut Chutney, Bread, Butter, Milk",Moong Dal Chilla,3.9,494,0,0,0,0,None,Normal,29.0,0.0,372.0,385.0,343.4,363,33,330,True,official_signed_menu
+2026-10-09,Friday,Lunch,"Aloo Chole Puri, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,494,0,0,0,0,None,Normal,29.0,0.0,481.0,483.0,431.7,500,32,468,True,official_signed_menu
+2026-10-09,Friday,High Tea,"Samosa, Tea, Coffee, Milk",Samosa,4.5,494,0,0,0,0,None,Normal,29.0,0.0,329.0,305.0,285.4,327,21,306,True,official_signed_menu
+2026-10-09,Friday,Dinner,"Idli, Uttapam, Sambhar, Coconut Chutney, Plain Rice, Roti",Uttapam,4.7,494,0,0,0,0,None,Normal,29.0,0.0,503.0,433.0,436.1,509,36,473,True,official_signed_menu
+2026-10-10,Saturday,Breakfast,"Methi Thepla, Bread, Butter, Milk, Tea",Methi Thepla,4.3,443,1,0,0,0,None,Low,30.7,0.0,330.0,213.0,335.6,244,3,241,True,official_signed_menu
+2026-10-10,Saturday,Lunch,"Rajma, Mix Veg, Rice, Curd, Rasam, Roti",Rajma,4.8,443,1,0,0,0,None,Low,30.7,0.0,468.0,374.0,429.6,420,9,411,True,official_signed_menu
+2026-10-10,Saturday,High Tea,"Cutlet, Tea, Coffee, Milk",Cutlet,3.8,443,1,0,0,0,None,Low,30.7,0.0,306.0,206.0,285.6,284,17,267,True,official_signed_menu
+2026-10-10,Saturday,Dinner,"Paneer Toofani, Green Rice, Masoor Ki Dal, Roti",Paneer Toofani,4.0,443,1,0,0,0,None,Low,30.7,0.0,473.0,345.0,441.9,417,27,390,True,official_signed_menu
+2026-10-11,Sunday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,424,1,0,0,0,None,Low,33.2,0.0,241.0,289.0,339.6,272,18,254,True,official_signed_menu
+2026-10-11,Sunday,Lunch,"Kadhai Pakoda, Veg Jaipuri, Rice, Nimbu Pani, Roti",Kadhi Pakoda,3.8,424,1,0,0,0,None,Low,33.2,0.0,411.0,388.0,434.9,422,37,385,True,official_signed_menu
+2026-10-11,Sunday,High Tea,"Paani Puri, Tea, Coffee, Milk",Paani Puri,4.3,424,1,0,0,0,None,Low,33.2,0.0,267.0,300.0,294.3,310,24,286,True,official_signed_menu
+2026-10-11,Sunday,Dinner,"Chole Bhature, Masala Rice, Vanilla Ice Cream, Chicken, Rice, Roti",Chole Bhature,4.8,424,1,0,0,0,None,Low,33.2,0.0,390.0,424.0,448.3,391,26,365,True,official_signed_menu
+2026-10-12,Monday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea",Daal Pakwaan,2.6,481,0,0,0,0,None,Normal,29.1,0.0,254.0,389.0,334.6,278,18,260,True,synthetic_extension
+2026-10-12,Monday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti, Salad",Rajma,4.8,481,0,0,0,0,None,Normal,29.1,0.0,385.0,411.0,434.4,446,31,415,True,synthetic_extension
+2026-10-12,Monday,High Tea,"Aloo Chole Tikki, Tea, Coffee, Milk",Aloo Chole Tikki,4.5,481,0,0,0,0,None,Normal,29.1,0.0,286.0,265.0,292.3,315,23,292,True,synthetic_extension
+2026-10-12,Monday,Dinner,"Matar Paneer, Mix Daal, Jeera Rice, Gulab Jamun, Roti",Matar Paneer,4.8,481,0,0,0,0,None,Normal,29.1,0.0,365.0,445.0,439.9,503,37,466,True,synthetic_extension
+2026-10-13,Tuesday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,512,0,0,0,0,None,Normal,30.4,0.0,260.0,389.0,316.1,395,17,378,True,synthetic_extension
+2026-10-13,Tuesday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Rice, Roti",Honey Chilli Potato,4.7,512,0,0,0,0,None,Normal,30.4,0.0,415.0,463.0,435.0,493,30,463,True,synthetic_extension
+2026-10-13,Tuesday,High Tea,"Bhel Puri, Tea, Coffee, Milk",Bhel Puri,4.2,512,0,0,0,0,None,Normal,30.4,0.0,292.0,305.0,296.1,335,26,309,True,synthetic_extension
+2026-10-13,Tuesday,Dinner,"Dum Aloo, Cabbage Matar, Daal, Rice, Roti",Dum Aloo,3.7,512,0,0,0,0,None,Normal,30.4,0.0,466.0,448.0,442.9,464,29,435,True,synthetic_extension
+2026-10-14,Wednesday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,507,0,0,0,0,None,Normal,29.6,0.0,378.0,367.0,314.6,372,20,352,True,synthetic_extension
+2026-10-14,Wednesday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti",Soyabean Masala,2.5,507,0,0,0,0,None,Normal,29.6,0.0,463.0,422.0,435.0,415,12,403,True,synthetic_extension
+2026-10-14,Wednesday,High Tea,"Pasta, Tea, Coffee, Milk",Pasta,4.0,507,0,0,0,0,None,Normal,29.6,0.0,309.0,288.0,296.7,327,30,297,True,synthetic_extension
+2026-10-14,Wednesday,Dinner,"Kadhai Paneer, Daal Makhani, Jeera Rice, Roti, Salad",Kadhai Paneer,4.8,507,0,0,0,0,None,Normal,29.6,0.0,435.0,455.0,441.0,477,23,454,True,synthetic_extension
+2026-10-15,Thursday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,494,0,0,0,0,None,Normal,28.6,0.0,352.0,372.0,312.4,393,6,387,True,synthetic_extension
+2026-10-15,Thursday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,494,0,0,0,0,None,Normal,28.6,0.0,403.0,481.0,432.3,486,34,452,True,synthetic_extension
+2026-10-15,Thursday,High Tea,"Samosa, Tea, Coffee, Milk, Chutney",Samosa,4.5,494,0,0,0,0,None,Normal,28.6,0.0,297.0,329.0,298.0,353,21,332,True,synthetic_extension
+2026-10-15,Thursday,Dinner,"Palak Paneer, Daal Makhni, Jeera Rice, Roti",Palak Paneer,4.5,494,0,0,0,0,None,Normal,28.6,0.0,454.0,503.0,440.9,470,32,438,True,synthetic_extension
+2026-10-16,Friday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,499,0,0,0,0,None,Normal,30.5,0.0,387.0,330.0,314.6,372,16,356,True,synthetic_extension
+2026-10-16,Friday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,499,0,0,0,0,None,Normal,30.5,0.0,452.0,468.0,428.1,443,17,426,True,synthetic_extension
+2026-10-16,Friday,High Tea,"Dal Vada, Tea, Coffee, Milk",Dal Vada,3.4,499,0,0,0,0,None,Normal,30.5,0.0,332.0,306.0,298.4,287,17,270,True,synthetic_extension
+2026-10-16,Friday,Dinner,"Malai Kofta, Dum Biryani, Boondi Raita, Roti",Malai Kofta,3.6,499,0,0,0,0,None,Normal,30.5,0.0,438.0,473.0,431.6,474,32,442,True,synthetic_extension
+2026-10-17,Saturday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter",Uttapam,4.7,415,1,0,0,0,None,Low,28.3,0.0,356.0,241.0,318.3,237,6,231,True,synthetic_extension
+2026-10-17,Saturday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,415,1,0,0,0,None,Low,28.3,0.0,426.0,411.0,422.1,374,21,353,True,synthetic_extension
+2026-10-17,Saturday,High Tea,"Maggie, Tea, Coffee, Milk",Maggie,4.8,415,1,0,0,0,None,Low,28.3,0.0,270.0,267.0,293.3,281,8,273,True,synthetic_extension
+2026-10-17,Saturday,Dinner,"Besan gatta, Lauki Chana, Daal Tadka, Rice, Roti",Besan Gatta,3.3,415,1,0,0,0,None,Low,28.3,0.0,442.0,390.0,427.1,338,10,328,True,synthetic_extension
+2026-10-18,Sunday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,427,1,0,0,0,None,Low,29.6,0.0,231.0,254.0,316.9,262,7,255,True,synthetic_extension
+2026-10-18,Sunday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Buttermilk, Roti",Kadhi Pakoda,3.8,427,1,0,0,0,None,Low,29.6,0.0,353.0,385.0,413.9,388,16,372,True,synthetic_extension
+2026-10-18,Sunday,High Tea,"Bread Pakoda, Tea, Coffee, Milk",Bread Pakoda,4.0,427,1,0,0,0,None,Low,29.6,0.0,273.0,286.0,294.1,241,12,229,True,synthetic_extension
+2026-10-18,Sunday,Dinner,"Paneer Toofani, Green Rice, Masoor Ki Dal, Roti",Paneer Toofani,4.0,427,1,0,0,0,None,Low,29.6,0.0,328.0,365.0,418.3,394,23,371,True,synthetic_extension
+2026-10-19,Monday,Breakfast,"Moong Dal Chilla, Chutney, Bread, Butter, Milk",Moong Dal Chilla,3.9,499,0,0,0,0,None,Normal,31.8,0.0,255.0,260.0,317.0,384,17,367,True,synthetic_extension
+2026-10-19,Monday,Lunch,"Malai Pyaz, Sevtamatar, Daal, Rice, Buttermilk, Roti",Malai Pyaz,3.2,499,0,0,0,0,None,Normal,31.8,0.0,372.0,415.0,412.0,457,30,427,True,synthetic_extension
+2026-10-19,Monday,High Tea,"Paani Puri, Tea, Coffee, Milk",Paani Puri,4.3,499,0,0,0,0,None,Normal,31.8,0.0,229.0,292.0,286.0,325,16,309,True,synthetic_extension
+2026-10-19,Monday,Dinner,"Daal Baati Churma, Paratha, Aloo Matar, Rice",Daal Baati Churma,3.1,499,0,0,0,0,None,Normal,31.8,0.0,371.0,466.0,419.1,447,38,409,True,synthetic_extension
+2026-10-20,Tuesday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea",Daal Pakwaan,2.6,489,0,1,0,0,Vijaya Dashami,Suspended,25.8,0.0,367.0,378.0,332.3,327,28,299,True,synthetic_extension
+2026-10-20,Tuesday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti, Salad",Rajma,4.8,489,0,1,0,0,Vijaya Dashami,Suspended,25.8,0.0,427.0,463.0,413.7,514,43,471,True,synthetic_extension
+2026-10-20,Tuesday,High Tea,"Crispy Corn, Tea, Coffee, Milk",Crispy Corn,4.0,489,0,1,0,0,Vijaya Dashami,Suspended,25.8,0.0,309.0,309.0,288.4,320,12,308,True,synthetic_extension
+2026-10-20,Tuesday,Dinner,"Achari Aloo, Kala Chana, Dal, Rice, Sweet, Roti",Achari Aloo,3.5,489,0,1,0,0,Vijaya Dashami,Suspended,25.8,0.0,409.0,435.0,411.0,457,36,421,True,synthetic_extension
+2026-10-21,Wednesday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,500,0,0,0,0,None,Normal,25.8,0.0,299.0,352.0,321.0,363,14,349,True,synthetic_extension
+2026-10-21,Wednesday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Rice, Roti",Honey Chilli Potato,4.7,500,0,0,0,0,None,Normal,25.8,0.0,471.0,403.0,414.9,470,27,443,True,synthetic_extension
+2026-10-21,Wednesday,High Tea,"White Dhokla, Green Chutney, Tea, Coffee",White Dhokla,3.6,500,0,0,0,0,None,Normal,25.8,0.0,308.0,297.0,288.3,307,19,288,True,synthetic_extension
+2026-10-21,Wednesday,Dinner,"Chole Bhature, Masala Rice, Boondi Raita, Ice Cream, Chicken, Roti",Chole Bhature,4.8,500,0,0,0,0,None,Normal,25.8,0.0,421.0,454.0,409.0,518,32,486,True,synthetic_extension
+2026-10-22,Thursday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,475,0,0,0,0,None,Normal,26.2,0.0,349.0,387.0,320.6,367,22,345,True,synthetic_extension
+2026-10-22,Thursday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti",Soyabean Masala,2.5,475,0,0,0,0,None,Normal,26.2,0.0,443.0,452.0,420.6,423,28,395,True,synthetic_extension
+2026-10-22,Thursday,High Tea,"Cutlet, Tea, Coffee, Milk",Cutlet,3.8,475,0,0,0,0,None,Normal,26.2,0.0,288.0,332.0,287.0,288,11,277,True,synthetic_extension
+2026-10-22,Thursday,Dinner,"Matar Paneer, Mix Daal, Jeera Rice, Gulab Jamun, Roti",Matar Paneer,4.8,475,0,0,0,0,None,Normal,26.2,0.0,486.0,438.0,413.6,463,35,428,True,synthetic_extension
+2026-10-23,Friday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,537,0,0,0,1,Sabrang (Annual University Fest),Fest,28.6,0.0,345.0,356.0,314.6,397,9,388,True,synthetic_extension
+2026-10-23,Friday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,537,0,0,0,1,Sabrang (Annual University Fest),Fest,28.6,0.0,395.0,426.0,412.4,491,25,466,True,synthetic_extension
+2026-10-23,Friday,High Tea,"Aloo Chole Tikki, Tea, Coffee, Milk",Aloo Chole Tikki,4.5,537,0,0,0,1,Sabrang (Annual University Fest),Fest,28.6,0.0,277.0,270.0,279.1,347,14,333,True,synthetic_extension
+2026-10-23,Friday,Dinner,"Dum Aloo, Cabbage Matar, Daal, Rice, Roti",Dum Aloo,3.7,537,0,0,0,1,Sabrang (Annual University Fest),Fest,28.6,0.0,428.0,442.0,412.1,500,32,468,True,synthetic_extension
+2026-10-24,Saturday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,531,1,0,0,1,Sabrang (Annual University Fest),Fest,26.5,0.0,388.0,231.0,319.1,334,34,300,True,synthetic_extension
+2026-10-24,Saturday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,531,1,0,0,1,Sabrang (Annual University Fest),Fest,26.5,0.0,466.0,353.0,418.1,470,32,438,True,synthetic_extension
+2026-10-24,Saturday,High Tea,"Bhel Puri, Tea, Coffee, Milk",Bhel Puri,4.2,531,1,0,0,1,Sabrang (Annual University Fest),Fest,26.5,0.0,333.0,273.0,288.1,318,28,290,True,synthetic_extension
+2026-10-24,Saturday,Dinner,"Kadhai Paneer, Daal Makhani, Jeera Rice, Roti, Salad",Kadhai Paneer,4.8,531,1,0,0,1,Sabrang (Annual University Fest),Fest,26.5,0.0,468.0,328.0,415.9,503,23,480,True,synthetic_extension
+2026-10-25,Sunday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter",Uttapam,4.7,442,1,0,0,0,None,Low,28.0,0.0,300.0,255.0,329.0,267,17,250,True,synthetic_extension
+2026-10-25,Sunday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,442,1,0,0,0,None,Low,28.0,0.0,438.0,372.0,430.3,395,24,371,True,synthetic_extension
+2026-10-25,Sunday,High Tea,"Pasta, Tea, Coffee, Milk",Pasta,4.0,442,1,0,0,0,None,Low,28.0,0.0,290.0,229.0,290.6,274,26,248,True,synthetic_extension
+2026-10-25,Sunday,Dinner,"Palak Paneer, Daal Makhni, Jeera Rice, Roti",Palak Paneer,4.5,442,1,0,0,0,None,Low,28.0,0.0,480.0,371.0,437.6,401,25,376,True,synthetic_extension
+2026-10-26,Monday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,500,0,0,0,0,None,Normal,29.1,0.0,250.0,367.0,328.3,382,26,356,True,synthetic_extension
+2026-10-26,Monday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Buttermilk, Roti",Kadhi Pakoda,3.8,500,0,0,0,0,None,Normal,29.1,0.0,371.0,427.0,430.1,453,31,422,True,synthetic_extension
+2026-10-26,Monday,High Tea,"Samosa, Tea, Coffee, Milk, Chutney",Samosa,4.5,500,0,0,0,0,None,Normal,29.1,0.0,248.0,309.0,293.3,350,18,332,True,synthetic_extension
+2026-10-26,Monday,Dinner,"Malai Kofta, Dum Biryani, Boondi Raita, Roti",Malai Kofta,3.6,500,0,0,0,0,None,Normal,29.1,0.0,376.0,409.0,438.3,449,21,428,True,synthetic_extension
+2026-10-27,Tuesday,Breakfast,"Moong Dal Chilla, Chutney, Bread, Butter, Milk",Moong Dal Chilla,3.9,489,0,0,0,0,None,Normal,28.1,0.0,356.0,299.0,326.7,351,26,325,True,synthetic_extension
+2026-10-27,Tuesday,Lunch,"Malai Pyaz, Sevtamatar, Daal, Rice, Buttermilk, Roti",Malai Pyaz,3.2,489,0,0,0,0,None,Normal,28.1,0.0,422.0,471.0,429.4,455,23,432,True,synthetic_extension
+2026-10-27,Tuesday,High Tea,"Dal Vada, Tea, Coffee, Milk",Dal Vada,3.4,489,0,0,0,0,None,Normal,28.1,0.0,332.0,308.0,296.6,270,14,256,True,synthetic_extension
+2026-10-27,Tuesday,Dinner,"Besan gatta, Lauki Chana, Daal Tadka, Rice, Roti",Besan Gatta,3.3,489,0,0,0,0,None,Normal,28.1,0.0,428.0,421.0,441.0,413,17,396,True,synthetic_extension
+2026-10-28,Wednesday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea",Daal Pakwaan,2.6,539,0,0,0,0,None,Normal,30.5,0.0,325.0,349.0,330.4,353,28,325,True,synthetic_extension
+2026-10-28,Wednesday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti, Salad",Rajma,4.8,539,0,0,0,0,None,Normal,30.5,0.0,432.0,443.0,423.9,542,32,510,True,synthetic_extension
+2026-10-28,Wednesday,High Tea,"Maggie, Tea, Coffee, Milk",Maggie,4.8,539,0,0,0,0,None,Normal,30.5,0.0,256.0,288.0,289.1,381,17,364,True,synthetic_extension
+2026-10-28,Wednesday,Dinner,"Paneer Toofani, Green Rice, Masoor Ki Dal, Roti",Paneer Toofani,4.0,539,0,0,0,0,None,Normal,30.5,0.0,396.0,486.0,437.4,492,34,458,True,synthetic_extension
+2026-10-29,Thursday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,504,0,0,0,0,None,Normal,31.0,0.0,325.0,345.0,327.0,372,16,356,True,synthetic_extension
+2026-10-29,Thursday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Rice, Roti",Honey Chilli Potato,4.7,504,0,0,0,0,None,Normal,31.0,0.0,510.0,395.0,433.4,454,17,437,True,synthetic_extension
+2026-10-29,Thursday,High Tea,"Bread Pakoda, Tea, Coffee, Milk",Bread Pakoda,4.0,504,0,0,0,0,None,Normal,31.0,0.0,364.0,277.0,300.0,306,14,292,True,synthetic_extension
+2026-10-29,Thursday,Dinner,"Daal Baati Churma, Paratha, Aloo Matar, Rice",Daal Baati Churma,3.1,504,0,0,0,0,None,Normal,31.0,0.0,458.0,428.0,433.4,445,25,420,True,synthetic_extension
+2026-10-30,Friday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,500,0,0,0,0,None,Normal,25.5,0.0,356.0,388.0,328.6,392,20,372,True,synthetic_extension
+2026-10-30,Friday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti",Soyabean Masala,2.5,500,0,0,0,0,None,Normal,25.5,0.0,437.0,466.0,439.4,409,18,391,True,synthetic_extension
+2026-10-30,Friday,High Tea,"Paani Puri, Tea, Coffee, Milk",Paani Puri,4.3,500,0,0,0,0,None,Normal,25.5,0.0,292.0,333.0,302.1,343,19,324,True,synthetic_extension
+2026-10-30,Friday,Dinner,"Achari Aloo, Kala Chana, Dal, Rice, Sweet, Roti",Achari Aloo,3.5,500,0,0,0,0,None,Normal,25.5,0.0,420.0,468.0,432.3,455,24,431,True,synthetic_extension
+2026-10-31,Saturday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,445,1,0,0,0,None,Low,27.4,0.0,372.0,300.0,326.3,285,24,261,True,synthetic_extension
+2026-10-31,Saturday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,445,1,0,0,0,None,Low,27.4,0.0,391.0,438.0,428.7,409,27,382,True,synthetic_extension
+2026-10-31,Saturday,High Tea,"Crispy Corn, Tea, Coffee, Milk",Crispy Corn,4.0,445,1,0,0,0,None,Low,27.4,0.0,324.0,290.0,300.9,292,23,269,True,synthetic_extension
+2026-10-31,Saturday,Dinner,"Chole Bhature, Masala Rice, Boondi Raita, Ice Cream, Chicken, Roti",Chole Bhature,4.8,445,1,0,0,0,None,Low,27.4,0.0,431.0,480.0,427.0,408,22,386,True,synthetic_extension
+2026-11-01,Sunday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,393,1,0,0,0,None,Low,16.2,0.0,261.0,250.0,320.7,219,12,207,True,synthetic_extension
+2026-11-01,Sunday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,393,1,0,0,0,None,Low,16.2,0.0,382.0,371.0,420.7,351,21,330,True,synthetic_extension
+2026-11-01,Sunday,High Tea,"White Dhokla, Green Chutney, Tea, Coffee",White Dhokla,3.6,393,1,0,0,0,None,Low,16.2,0.0,269.0,248.0,297.9,231,15,216,True,synthetic_extension
+2026-11-01,Sunday,Dinner,"Matar Paneer, Mix Daal, Jeera Rice, Gulab Jamun, Roti",Matar Paneer,4.8,393,1,0,0,0,None,Low,16.2,0.0,386.0,376.0,413.6,349,14,335,True,synthetic_extension
+2026-11-02,Monday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter",Uttapam,4.7,68,0,1,0,0,Deepawali Vacation,Vacation,22.6,0.0,207.0,356.0,314.6,49,2,47,True,synthetic_extension
+2026-11-02,Monday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,68,0,1,0,0,Deepawali Vacation,Vacation,22.6,0.0,330.0,422.0,414.9,70,2,68,True,synthetic_extension
+2026-11-02,Monday,High Tea,"Cutlet, Tea, Coffee, Milk",Cutlet,3.8,68,0,1,0,0,Deepawali Vacation,Vacation,22.6,0.0,216.0,332.0,293.3,30,6,24,True,synthetic_extension
+2026-11-02,Monday,Dinner,"Dum Aloo, Cabbage Matar, Daal, Rice, Roti",Dum Aloo,3.7,68,0,1,0,0,Deepawali Vacation,Vacation,22.6,0.0,335.0,428.0,407.7,75,7,68,True,synthetic_extension
+2026-11-03,Tuesday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,66,0,1,0,0,Deepawali Vacation,Vacation,22.6,0.0,47.0,325.0,270.4,57,5,52,True,synthetic_extension
+2026-11-03,Tuesday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Buttermilk, Roti",Kadhi Pakoda,3.8,66,0,1,0,0,Deepawali Vacation,Vacation,22.6,0.0,68.0,432.0,364.3,64,0,64,True,synthetic_extension
+2026-11-03,Tuesday,High Tea,"Aloo Chole Tikki, Tea, Coffee, Milk",Aloo Chole Tikki,4.5,66,0,1,0,0,Deepawali Vacation,Vacation,22.6,0.0,24.0,256.0,249.3,11,0,11,True,synthetic_extension
+2026-11-03,Tuesday,Dinner,"Kadhai Paneer, Daal Makhani, Jeera Rice, Roti, Salad",Kadhai Paneer,4.8,66,0,1,0,0,Deepawali Vacation,Vacation,22.6,0.0,68.0,396.0,356.3,66,0,66,True,synthetic_extension
+2026-11-04,Wednesday,Breakfast,"Moong Dal Chilla, Chutney, Bread, Butter, Milk",Moong Dal Chilla,3.9,72,0,1,0,0,Deepawali Vacation,Vacation,18.3,0.0,52.0,325.0,231.4,63,5,58,True,synthetic_extension
+2026-11-04,Wednesday,Lunch,"Malai Pyaz, Sevtamatar, Daal, Rice, Buttermilk, Roti",Malai Pyaz,3.2,72,0,1,0,0,Deepawali Vacation,Vacation,18.3,0.0,64.0,510.0,311.7,54,1,53,True,synthetic_extension
+2026-11-04,Wednesday,High Tea,"Bhel Puri, Tea, Coffee, Milk",Bhel Puri,4.2,72,0,1,0,0,Deepawali Vacation,Vacation,18.3,0.0,11.0,364.0,214.3,62,10,52,True,synthetic_extension
+2026-11-04,Wednesday,Dinner,"Palak Paneer, Daal Makhni, Jeera Rice, Roti",Palak Paneer,4.5,72,0,1,0,0,Deepawali Vacation,Vacation,18.3,0.0,66.0,458.0,309.1,58,2,56,True,synthetic_extension
+2026-11-05,Thursday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea",Daal Pakwaan,2.6,77,0,1,0,0,Deepawali Vacation,Vacation,16.3,0.0,58.0,356.0,193.3,61,0,61,True,synthetic_extension
+2026-11-05,Thursday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti, Salad",Rajma,4.8,77,0,1,0,0,Deepawali Vacation,Vacation,16.3,0.0,53.0,437.0,246.4,64,7,57,True,synthetic_extension
+2026-11-05,Thursday,High Tea,"Pasta, Tea, Coffee, Milk",Pasta,4.0,77,0,1,0,0,Deepawali Vacation,Vacation,16.3,0.0,52.0,292.0,169.7,49,10,39,True,synthetic_extension
+2026-11-05,Thursday,Dinner,"Malai Kofta, Dum Biryani, Boondi Raita, Roti",Malai Kofta,3.6,77,0,1,0,0,Deepawali Vacation,Vacation,16.3,0.0,56.0,420.0,251.7,77,0,77,True,synthetic_extension
+2026-11-06,Friday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,50,0,1,0,0,Deepawali Vacation,Vacation,18.0,0.0,61.0,372.0,151.1,20,0,20,True,synthetic_extension
+2026-11-06,Friday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Rice, Roti",Honey Chilli Potato,4.7,50,0,1,0,0,Deepawali Vacation,Vacation,18.0,0.0,57.0,391.0,192.1,35,0,35,True,synthetic_extension
+2026-11-06,Friday,High Tea,"Samosa, Tea, Coffee, Milk, Chutney",Samosa,4.5,50,0,1,0,0,Deepawali Vacation,Vacation,18.0,0.0,39.0,324.0,133.6,33,0,33,True,synthetic_extension
+2026-11-06,Friday,Dinner,"Besan gatta, Lauki Chana, Daal Tadka, Rice, Roti",Besan Gatta,3.3,50,0,1,0,0,Deepawali Vacation,Vacation,18.0,0.0,77.0,431.0,202.7,53,8,45,True,synthetic_extension
+2026-11-07,Saturday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,58,1,1,0,0,Deepawali Vacation,Vacation,16.9,0.0,20.0,261.0,100.9,25,0,25,True,synthetic_extension
+2026-11-07,Saturday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti",Soyabean Masala,2.5,58,1,1,0,0,Deepawali Vacation,Vacation,16.9,0.0,35.0,382.0,141.3,55,3,52,True,synthetic_extension
+2026-11-07,Saturday,High Tea,"Dal Vada, Tea, Coffee, Milk",Dal Vada,3.4,58,1,1,0,0,Deepawali Vacation,Vacation,16.9,0.0,33.0,269.0,92.0,45,2,43,True,synthetic_extension
+2026-11-07,Saturday,Dinner,"Paneer Toofani, Green Rice, Masoor Ki Dal, Roti",Paneer Toofani,4.0,58,1,1,0,0,Deepawali Vacation,Vacation,16.9,0.0,45.0,386.0,147.6,66,8,58,True,synthetic_extension
+2026-11-08,Sunday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,439,1,0,0,0,None,Low,15.3,1.2,25.0,207.0,67.1,269,13,256,True,synthetic_extension
+2026-11-08,Sunday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,439,1,0,0,0,None,Low,15.3,1.2,52.0,330.0,94.1,404,20,384,True,synthetic_extension
+2026-11-08,Sunday,High Tea,"Maggie, Tea, Coffee, Milk",Maggie,4.8,439,1,0,0,0,None,Low,15.3,1.2,43.0,216.0,59.7,284,22,262,True,synthetic_extension
+2026-11-08,Sunday,Dinner,"Daal Baati Churma, Paratha, Aloo Matar, Rice",Daal Baati Churma,3.1,439,1,0,0,0,None,Low,15.3,1.2,58.0,335.0,100.7,388,28,360,True,synthetic_extension
+2026-11-09,Monday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,493,0,1,0,0,Goverdhan Pooja,Suspended,20.2,0.0,256.0,47.0,74.1,375,23,352,True,synthetic_extension
+2026-11-09,Monday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,493,0,1,0,0,Goverdhan Pooja,Suspended,20.2,0.0,384.0,68.0,101.9,425,31,394,True,synthetic_extension
+2026-11-09,Monday,High Tea,"Bread Pakoda, Tea, Coffee, Milk",Bread Pakoda,4.0,493,0,1,0,0,Goverdhan Pooja,Suspended,20.2,0.0,262.0,24.0,66.3,315,10,305,True,synthetic_extension
+2026-11-09,Monday,Dinner,"Achari Aloo, Kala Chana, Dal, Rice, Sweet, Roti",Achari Aloo,3.5,493,0,1,0,0,Goverdhan Pooja,Suspended,20.2,0.0,360.0,68.0,104.3,463,21,442,True,synthetic_extension
+2026-11-10,Tuesday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter",Uttapam,4.7,508,0,0,0,0,None,Normal,19.4,0.0,352.0,52.0,117.7,409,31,378,True,synthetic_extension
+2026-11-10,Tuesday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,508,0,0,0,0,None,Normal,19.4,0.0,394.0,64.0,148.4,426,26,400,True,synthetic_extension
+2026-11-10,Tuesday,High Tea,"Paani Puri, Tea, Coffee, Milk",Paani Puri,4.3,508,0,0,0,0,None,Normal,19.4,0.0,305.0,11.0,106.4,329,26,303,True,synthetic_extension
+2026-11-10,Tuesday,Dinner,"Chole Bhature, Masala Rice, Boondi Raita, Ice Cream, Chicken, Roti",Chole Bhature,4.8,508,0,0,0,0,None,Normal,19.4,0.0,442.0,66.0,157.7,508,21,487,True,synthetic_extension
+2026-11-11,Wednesday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,514,0,0,0,0,None,Normal,21.1,0.0,378.0,58.0,164.3,412,25,387,True,synthetic_extension
+2026-11-11,Wednesday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Buttermilk, Roti",Kadhi Pakoda,3.8,514,0,0,0,0,None,Normal,21.1,0.0,400.0,53.0,196.4,463,20,443,True,synthetic_extension
+2026-11-11,Wednesday,High Tea,"Crispy Corn, Tea, Coffee, Milk",Crispy Corn,4.0,514,0,0,0,0,None,Normal,21.1,0.0,303.0,52.0,148.1,336,19,317,True,synthetic_extension
+2026-11-11,Wednesday,Dinner,"Matar Paneer, Mix Daal, Jeera Rice, Gulab Jamun, Roti",Matar Paneer,4.8,514,0,0,0,0,None,Normal,21.1,0.0,487.0,56.0,217.9,510,36,474,True,synthetic_extension
+2026-11-12,Thursday,Breakfast,"Moong Dal Chilla, Chutney, Bread, Butter, Milk",Moong Dal Chilla,3.9,493,0,0,0,0,None,Normal,20.3,0.0,387.0,61.0,211.3,338,15,323,True,synthetic_extension
+2026-11-12,Thursday,Lunch,"Malai Pyaz, Sevtamatar, Daal, Rice, Buttermilk, Roti",Malai Pyaz,3.2,493,0,0,0,0,None,Normal,20.3,0.0,443.0,57.0,252.1,444,24,420,True,synthetic_extension
+2026-11-12,Thursday,High Tea,"White Dhokla, Green Chutney, Tea, Coffee",White Dhokla,3.6,493,0,0,0,0,None,Normal,20.3,0.0,317.0,39.0,186.0,309,15,294,True,synthetic_extension
+2026-11-12,Thursday,Dinner,"Dum Aloo, Cabbage Matar, Daal, Rice, Roti",Dum Aloo,3.7,493,0,0,0,0,None,Normal,20.3,0.0,474.0,77.0,277.6,437,10,427,True,synthetic_extension
+2026-11-13,Friday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea",Daal Pakwaan,2.6,492,0,0,0,0,None,Normal,18.9,0.0,323.0,20.0,248.7,297,6,291,True,synthetic_extension
+2026-11-13,Friday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti, Salad",Rajma,4.8,492,0,0,0,0,None,Normal,18.9,0.0,420.0,35.0,304.0,472,14,458,True,synthetic_extension
+2026-11-13,Friday,High Tea,"Cutlet, Tea, Coffee, Milk",Cutlet,3.8,492,0,0,0,0,None,Normal,18.9,0.0,294.0,33.0,222.4,323,23,300,True,synthetic_extension
+2026-11-13,Friday,Dinner,"Kadhai Paneer, Daal Makhani, Jeera Rice, Roti, Salad",Kadhai Paneer,4.8,492,0,0,0,0,None,Normal,18.9,0.0,427.0,45.0,327.6,491,34,457,True,synthetic_extension
+2026-11-14,Saturday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,445,1,0,0,0,None,Low,20.9,0.0,291.0,25.0,287.4,290,11,279,True,synthetic_extension
+2026-11-14,Saturday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Rice, Roti",Honey Chilli Potato,4.7,445,1,0,0,0,None,Low,20.9,0.0,458.0,52.0,364.4,446,22,424,True,synthetic_extension
+2026-11-14,Saturday,High Tea,"Aloo Chole Tikki, Tea, Coffee, Milk",Aloo Chole Tikki,4.5,445,1,0,0,0,None,Low,20.9,0.0,300.0,43.0,260.6,306,18,288,True,synthetic_extension
+2026-11-14,Saturday,Dinner,"Palak Paneer, Daal Makhni, Jeera Rice, Roti",Palak Paneer,4.5,445,1,0,0,0,None,Low,20.9,0.0,457.0,58.0,386.4,400,18,382,True,synthetic_extension
+2026-11-15,Sunday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,446,1,0,0,0,None,Low,20.4,0.0,279.0,256.0,323.7,280,16,264,True,synthetic_extension
+2026-11-15,Sunday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti",Soyabean Masala,2.5,446,1,0,0,0,None,Low,20.4,0.0,424.0,384.0,417.6,374,23,351,True,synthetic_extension
+2026-11-15,Sunday,High Tea,"Bhel Puri, Tea, Coffee, Milk",Bhel Puri,4.2,446,1,0,0,0,None,Low,20.4,0.0,288.0,262.0,295.6,272,13,259,True,synthetic_extension
+2026-11-15,Sunday,Dinner,"Malai Kofta, Dum Biryani, Boondi Raita, Roti",Malai Kofta,3.6,446,1,0,0,0,None,Low,20.4,0.0,382.0,360.0,432.7,426,28,398,True,synthetic_extension
+2026-11-16,Monday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,533,0,0,0,0,None,Normal,21.9,0.0,264.0,352.0,324.9,424,28,396,True,synthetic_extension
+2026-11-16,Monday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,533,0,0,0,0,None,Normal,21.9,0.0,351.0,394.0,412.9,531,42,489,True,synthetic_extension
+2026-11-16,Monday,High Tea,"Pasta, Tea, Coffee, Milk",Pasta,4.0,533,0,0,0,0,None,Normal,21.9,0.0,259.0,305.0,295.1,329,16,313,True,synthetic_extension
+2026-11-16,Monday,Dinner,"Besan gatta, Lauki Chana, Daal Tadka, Rice, Roti",Besan Gatta,3.3,533,0,0,0,0,None,Normal,21.9,0.0,398.0,442.0,438.1,473,33,440,True,synthetic_extension
+2026-11-17,Tuesday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,499,0,0,0,0,None,Normal,18.7,0.0,396.0,378.0,331.1,372,28,344,True,synthetic_extension
+2026-11-17,Tuesday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,499,0,0,0,0,None,Normal,18.7,0.0,489.0,400.0,426.4,456,31,425,True,synthetic_extension
+2026-11-17,Tuesday,High Tea,"Samosa, Tea, Coffee, Milk, Chutney",Samosa,4.5,499,0,0,0,0,None,Normal,18.7,0.0,313.0,303.0,296.3,321,20,301,True,synthetic_extension
+2026-11-17,Tuesday,Dinner,"Paneer Toofani, Green Rice, Masoor Ki Dal, Roti",Paneer Toofani,4.0,499,0,0,0,0,None,Normal,18.7,0.0,440.0,487.0,437.9,495,35,460,True,synthetic_extension
+2026-11-18,Wednesday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter",Uttapam,4.7,491,0,0,0,0,None,Normal,15.7,0.0,344.0,387.0,326.3,357,14,343,True,synthetic_extension
+2026-11-18,Wednesday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,491,0,0,0,0,None,Normal,15.7,0.0,425.0,443.0,430.0,438,31,407,True,synthetic_extension
+2026-11-18,Wednesday,High Tea,"Dal Vada, Tea, Coffee, Milk",Dal Vada,3.4,491,0,0,0,0,None,Normal,15.7,0.0,301.0,317.0,296.0,287,16,271,True,synthetic_extension
+2026-11-18,Wednesday,Dinner,"Daal Baati Churma, Paratha, Aloo Matar, Rice",Daal Baati Churma,3.1,491,0,0,0,0,None,Normal,15.7,0.0,460.0,474.0,434.0,416,28,388,True,synthetic_extension
+2026-11-19,Thursday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,528,0,0,0,0,None,Normal,19.2,0.0,343.0,323.0,320.0,424,13,411,True,synthetic_extension
+2026-11-19,Thursday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Buttermilk, Roti",Kadhi Pakoda,3.8,528,0,0,0,0,None,Normal,19.2,0.0,407.0,420.0,424.9,480,22,458,True,synthetic_extension
+2026-11-19,Thursday,High Tea,"Maggie, Tea, Coffee, Milk",Maggie,4.8,528,0,0,0,0,None,Normal,19.2,0.0,271.0,294.0,289.4,355,16,339,True,synthetic_extension
+2026-11-19,Thursday,Dinner,"Achari Aloo, Kala Chana, Dal, Rice, Sweet, Roti",Achari Aloo,3.5,528,0,0,0,0,None,Normal,19.2,0.0,388.0,427.0,421.7,490,35,455,True,synthetic_extension
+2026-11-20,Friday,Breakfast,"Moong Dal Chilla, Chutney, Bread, Butter, Milk",Moong Dal Chilla,3.9,506,0,0,0,0,None,Normal,18.9,0.0,411.0,291.0,332.6,375,29,346,True,synthetic_extension
+2026-11-20,Friday,Lunch,"Malai Pyaz, Sevtamatar, Daal, Rice, Buttermilk, Roti",Malai Pyaz,3.2,506,0,0,0,0,None,Normal,18.9,0.0,458.0,458.0,430.3,479,29,450,True,synthetic_extension
+2026-11-20,Friday,High Tea,"Bread Pakoda, Tea, Coffee, Milk",Bread Pakoda,4.0,506,0,0,0,0,None,Normal,18.9,0.0,339.0,300.0,295.9,314,14,300,True,synthetic_extension
+2026-11-20,Friday,Dinner,"Chole Bhature, Masala Rice, Boondi Raita, Ice Cream, Chicken, Roti",Chole Bhature,4.8,506,0,0,0,0,None,Normal,18.9,0.0,455.0,457.0,425.7,497,29,468,True,synthetic_extension
+2026-11-21,Saturday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea",Daal Pakwaan,2.6,433,1,0,0,0,None,Low,17.1,0.0,346.0,279.0,340.4,253,18,235,True,synthetic_extension
+2026-11-21,Saturday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti, Salad",Rajma,4.8,433,1,0,0,0,None,Low,17.1,0.0,450.0,424.0,429.1,401,22,379,True,synthetic_extension
+2026-11-21,Saturday,High Tea,"Paani Puri, Tea, Coffee, Milk",Paani Puri,4.3,433,1,0,0,0,None,Low,17.1,0.0,300.0,288.0,295.9,276,14,262,True,synthetic_extension
+2026-11-21,Saturday,Dinner,"Matar Paneer, Mix Daal, Jeera Rice, Gulab Jamun, Roti",Matar Paneer,4.8,433,1,0,0,0,None,Low,17.1,0.0,468.0,382.0,427.3,426,21,405,True,synthetic_extension
+2026-11-22,Sunday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,419,1,0,0,0,None,Low,21.6,0.0,235.0,264.0,334.1,251,16,235,True,synthetic_extension
+2026-11-22,Sunday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Rice, Roti",Honey Chilli Potato,4.7,419,1,0,0,0,None,Low,21.6,0.0,379.0,351.0,422.7,392,11,381,True,synthetic_extension
+2026-11-22,Sunday,High Tea,"Crispy Corn, Tea, Coffee, Milk",Crispy Corn,4.0,419,1,0,0,0,None,Low,21.6,0.0,262.0,259.0,292.1,253,16,237,True,synthetic_extension
+2026-11-22,Sunday,Dinner,"Dum Aloo, Cabbage Matar, Daal, Rice, Roti",Dum Aloo,3.7,419,1,0,0,0,None,Low,21.6,0.0,405.0,398.0,430.6,384,25,359,True,synthetic_extension
+2026-11-23,Monday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,507,0,0,0,1,Convocation & Founders Day,High,19.8,0.0,235.0,396.0,330.0,393,18,375,True,synthetic_extension
+2026-11-23,Monday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti",Soyabean Masala,2.5,507,0,0,0,1,Convocation & Founders Day,High,19.8,0.0,381.0,489.0,427.0,419,21,398,True,synthetic_extension
+2026-11-23,Monday,High Tea,"White Dhokla, Green Chutney, Tea, Coffee",White Dhokla,3.6,507,0,0,0,1,Convocation & Founders Day,High,19.8,0.0,237.0,313.0,289.0,313,18,295,True,synthetic_extension
+2026-11-23,Monday,Dinner,"Kadhai Paneer, Daal Makhani, Jeera Rice, Roti, Salad",Kadhai Paneer,4.8,507,0,0,0,1,Convocation & Founders Day,High,19.8,0.0,359.0,440.0,425.0,515,35,480,True,synthetic_extension
+2026-11-24,Tuesday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,504,0,0,0,0,None,Normal,19.5,0.0,375.0,344.0,327.0,420,40,380,True,synthetic_extension
+2026-11-24,Tuesday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,504,0,0,0,0,None,Normal,19.5,0.0,398.0,425.0,414.0,458,26,432,True,synthetic_extension
+2026-11-24,Tuesday,High Tea,"Cutlet, Tea, Coffee, Milk",Cutlet,3.8,504,0,0,0,0,None,Normal,19.5,0.0,295.0,301.0,286.4,317,25,292,True,synthetic_extension
+2026-11-24,Tuesday,Dinner,"Palak Paneer, Daal Makhni, Jeera Rice, Roti",Palak Paneer,4.5,504,0,0,0,0,None,Normal,19.5,0.0,480.0,460.0,430.7,489,19,470,True,synthetic_extension
+2026-11-25,Wednesday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,461,0,0,0,0,None,Normal,18.4,0.0,380.0,343.0,332.1,363,34,329,True,synthetic_extension
+2026-11-25,Wednesday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,461,0,0,0,0,None,Normal,18.4,0.0,432.0,407.0,415.0,427,23,404,True,synthetic_extension
+2026-11-25,Wednesday,High Tea,"Aloo Chole Tikki, Tea, Coffee, Milk",Aloo Chole Tikki,4.5,461,0,0,0,0,None,Normal,18.4,0.0,292.0,271.0,285.1,336,26,310,True,synthetic_extension
+2026-11-25,Wednesday,Dinner,"Malai Kofta, Dum Biryani, Boondi Raita, Roti",Malai Kofta,3.6,461,0,0,0,0,None,Normal,18.4,0.0,470.0,388.0,432.1,433,34,399,True,synthetic_extension
+2026-11-26,Thursday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter",Uttapam,4.7,518,0,0,0,0,None,Normal,18.9,0.0,329.0,411.0,330.1,412,24,388,True,synthetic_extension
+2026-11-26,Thursday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,518,0,0,0,0,None,Normal,18.9,0.0,404.0,458.0,414.6,461,25,436,True,synthetic_extension
+2026-11-26,Thursday,High Tea,"Bhel Puri, Tea, Coffee, Milk",Bhel Puri,4.2,518,0,0,0,0,None,Normal,18.9,0.0,310.0,339.0,290.7,302,14,288,True,synthetic_extension
+2026-11-26,Thursday,Dinner,"Besan gatta, Lauki Chana, Daal Tadka, Rice, Roti",Besan Gatta,3.3,518,0,0,0,0,None,Normal,18.9,0.0,399.0,455.0,433.7,479,40,439,True,synthetic_extension
+2026-11-27,Friday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,521,0,0,0,0,None,Normal,21.8,0.0,388.0,346.0,326.9,382,19,363,True,synthetic_extension
+2026-11-27,Friday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Buttermilk, Roti",Kadhi Pakoda,3.8,521,0,0,0,0,None,Normal,21.8,0.0,436.0,450.0,411.4,471,29,442,True,synthetic_extension
+2026-11-27,Friday,High Tea,"Pasta, Tea, Coffee, Milk",Pasta,4.0,521,0,0,0,0,None,Normal,21.8,0.0,288.0,300.0,283.4,348,24,324,True,synthetic_extension
+2026-11-27,Friday,Dinner,"Paneer Toofani, Green Rice, Masoor Ki Dal, Roti",Paneer Toofani,4.0,521,0,0,0,0,None,Normal,21.8,0.0,439.0,468.0,431.4,477,24,453,True,synthetic_extension
+2026-11-28,Saturday,Breakfast,"Moong Dal Chilla, Chutney, Bread, Butter, Milk",Moong Dal Chilla,3.9,458,1,0,0,0,None,Low,20.2,0.0,363.0,235.0,329.3,262,17,245,True,synthetic_extension
+2026-11-28,Saturday,Lunch,"Malai Pyaz, Sevtamatar, Daal, Rice, Buttermilk, Roti",Malai Pyaz,3.2,458,1,0,0,0,None,Low,20.2,0.0,442.0,379.0,410.3,430,19,411,True,synthetic_extension
+2026-11-28,Saturday,High Tea,"Samosa, Tea, Coffee, Milk, Chutney",Samosa,4.5,458,1,0,0,0,None,Low,20.2,0.0,324.0,262.0,286.9,307,13,294,True,synthetic_extension
+2026-11-28,Saturday,Dinner,"Daal Baati Churma, Paratha, Aloo Matar, Rice",Daal Baati Churma,3.1,458,1,0,0,0,None,Low,20.2,0.0,453.0,405.0,429.3,400,17,383,True,synthetic_extension
+2026-11-29,Sunday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea",Daal Pakwaan,2.6,431,1,0,0,0,None,Low,20.6,0.0,245.0,235.0,330.7,202,6,196,True,synthetic_extension
+2026-11-29,Sunday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti, Salad",Rajma,4.8,431,1,0,0,0,None,Low,20.6,0.0,411.0,381.0,414.9,431,24,407,True,synthetic_extension
+2026-11-29,Sunday,High Tea,"Dal Vada, Tea, Coffee, Milk",Dal Vada,3.4,431,1,0,0,0,None,Low,20.6,0.0,294.0,237.0,291.4,268,9,259,True,synthetic_extension
+2026-11-29,Sunday,Dinner,"Achari Aloo, Kala Chana, Dal, Rice, Sweet, Roti",Achari Aloo,3.5,431,1,0,0,0,None,Low,20.6,0.0,383.0,359.0,426.1,345,16,329,True,synthetic_extension
+2026-11-30,Monday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,514,0,0,1,0,End Term Exams / Jury,Exam,16.9,0.0,196.0,375.0,325.1,439,32,407,True,synthetic_extension
+2026-11-30,Monday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Rice, Roti",Honey Chilli Potato,4.7,514,0,0,1,0,End Term Exams / Jury,Exam,16.9,0.0,407.0,398.0,418.6,521,35,486,True,synthetic_extension
+2026-11-30,Monday,High Tea,"Maggie, Tea, Coffee, Milk",Maggie,4.8,514,0,0,1,0,End Term Exams / Jury,Exam,16.9,0.0,259.0,295.0,294.6,341,15,326,True,synthetic_extension
+2026-11-30,Monday,Dinner,"Chole Bhature, Masala Rice, Boondi Raita, Ice Cream, Chicken, Roti",Chole Bhature,4.8,514,0,0,1,0,End Term Exams / Jury,Exam,16.9,0.0,329.0,480.0,421.9,517,30,487,True,synthetic_extension
+2026-12-01,Tuesday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,524,0,0,1,0,End Term Exams / Jury,Exam,15.8,0.0,407.0,380.0,329.7,418,25,393,True,synthetic_extension
+2026-12-01,Tuesday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti",Soyabean Masala,2.5,524,0,0,1,0,End Term Exams / Jury,Exam,15.8,0.0,486.0,432.0,431.1,423,32,391,True,synthetic_extension
+2026-12-01,Tuesday,High Tea,"Bread Pakoda, Tea, Coffee, Milk",Bread Pakoda,4.0,524,0,0,1,0,End Term Exams / Jury,Exam,15.8,0.0,326.0,292.0,299.0,360,27,333,True,synthetic_extension
+2026-12-01,Tuesday,Dinner,"Matar Paneer, Mix Daal, Jeera Rice, Gulab Jamun, Roti",Matar Paneer,4.8,524,0,0,1,0,End Term Exams / Jury,Exam,15.8,0.0,487.0,470.0,422.9,533,18,515,True,synthetic_extension
+2026-12-02,Wednesday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,516,0,0,1,0,End Term Exams / Jury,Exam,21.8,0.0,393.0,329.0,331.6,396,9,387,True,synthetic_extension
+2026-12-02,Wednesday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,516,0,0,1,0,End Term Exams / Jury,Exam,21.8,0.0,391.0,404.0,425.3,500,20,480,True,synthetic_extension
+2026-12-02,Wednesday,High Tea,"Paani Puri, Tea, Coffee, Milk",Paani Puri,4.3,516,0,0,1,0,End Term Exams / Jury,Exam,21.8,0.0,333.0,310.0,304.9,373,26,347,True,synthetic_extension
+2026-12-02,Wednesday,Dinner,"Dum Aloo, Cabbage Matar, Daal, Rice, Roti",Dum Aloo,3.7,516,0,0,1,0,End Term Exams / Jury,Exam,21.8,0.0,515.0,399.0,429.3,533,19,514,True,synthetic_extension
+2026-12-03,Thursday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,511,0,0,1,0,End Term Exams / Jury,Exam,21.2,0.0,387.0,388.0,339.9,415,28,387,True,synthetic_extension
+2026-12-03,Thursday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,511,0,0,1,0,End Term Exams / Jury,Exam,21.2,0.0,480.0,436.0,436.1,481,18,463,True,synthetic_extension
+2026-12-03,Thursday,High Tea,"Crispy Corn, Tea, Coffee, Milk",Crispy Corn,4.0,511,0,0,1,0,End Term Exams / Jury,Exam,21.2,0.0,347.0,288.0,310.1,320,22,298,True,synthetic_extension
+2026-12-03,Thursday,Dinner,"Kadhai Paneer, Daal Makhani, Jeera Rice, Roti, Salad",Kadhai Paneer,4.8,511,0,0,1,0,End Term Exams / Jury,Exam,21.2,0.0,514.0,439.0,445.7,513,22,491,True,synthetic_extension
+2026-12-04,Friday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter",Uttapam,4.7,515,0,0,1,0,End Term Exams / Jury,Exam,22.4,0.0,387.0,363.0,339.7,427,34,393,True,synthetic_extension
+2026-12-04,Friday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,515,0,0,1,0,End Term Exams / Jury,Exam,22.4,0.0,463.0,442.0,440.0,471,30,441,True,synthetic_extension
+2026-12-04,Friday,High Tea,"White Dhokla, Green Chutney, Tea, Coffee",White Dhokla,3.6,515,0,0,1,0,End Term Exams / Jury,Exam,22.4,0.0,298.0,324.0,311.6,335,21,314,True,synthetic_extension
+2026-12-04,Friday,Dinner,"Palak Paneer, Daal Makhni, Jeera Rice, Roti",Palak Paneer,4.5,515,0,0,1,0,End Term Exams / Jury,Exam,22.4,0.0,491.0,453.0,453.1,519,20,499,True,synthetic_extension
+2026-12-05,Saturday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,526,1,0,1,0,End Term Exams / Jury,Exam,19.7,0.0,393.0,245.0,344.0,377,21,356,True,synthetic_extension
+2026-12-05,Saturday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Buttermilk, Roti",Kadhi Pakoda,3.8,526,1,0,1,0,End Term Exams / Jury,Exam,19.7,0.0,441.0,411.0,439.9,515,29,486,True,synthetic_extension
+2026-12-05,Saturday,High Tea,"Cutlet, Tea, Coffee, Milk",Cutlet,3.8,526,1,0,1,0,End Term Exams / Jury,Exam,19.7,0.0,314.0,294.0,310.1,331,24,307,True,synthetic_extension
+2026-12-05,Saturday,Dinner,"Malai Kofta, Dum Biryani, Boondi Raita, Roti",Malai Kofta,3.6,526,1,0,1,0,End Term Exams / Jury,Exam,19.7,0.0,499.0,383.0,459.7,494,26,468,True,synthetic_extension
+2026-12-06,Sunday,Breakfast,"Moong Dal Chilla, Chutney, Bread, Butter, Milk",Moong Dal Chilla,3.9,518,1,0,1,0,End Term Exams / Jury,Exam,21.5,0.0,356.0,196.0,359.9,328,22,306,True,synthetic_extension
+2026-12-06,Sunday,Lunch,"Malai Pyaz, Sevtamatar, Daal, Rice, Buttermilk, Roti",Malai Pyaz,3.2,518,1,0,1,0,End Term Exams / Jury,Exam,21.5,0.0,486.0,407.0,450.6,478,16,462,True,synthetic_extension
+2026-12-06,Sunday,High Tea,"Aloo Chole Tikki, Tea, Coffee, Milk",Aloo Chole Tikki,4.5,518,1,0,1,0,End Term Exams / Jury,Exam,21.5,0.0,307.0,259.0,312.0,382,15,367,True,synthetic_extension
+2026-12-06,Sunday,Dinner,"Besan gatta, Lauki Chana, Daal Tadka, Rice, Roti",Besan Gatta,3.3,518,1,0,1,0,End Term Exams / Jury,Exam,21.5,0.0,468.0,329.0,471.9,483,24,459,True,synthetic_extension
+2026-12-07,Monday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea",Daal Pakwaan,2.6,530,0,0,1,0,End Term Exams / Jury,Exam,19.0,0.0,306.0,407.0,375.6,371,26,345,True,synthetic_extension
+2026-12-07,Monday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti, Salad",Rajma,4.8,530,0,0,1,0,End Term Exams / Jury,Exam,19.0,0.0,462.0,486.0,458.4,557,31,526,True,synthetic_extension
+2026-12-07,Monday,High Tea,"Bhel Puri, Tea, Coffee, Milk",Bhel Puri,4.2,530,0,0,1,0,End Term Exams / Jury,Exam,19.0,0.0,367.0,326.0,327.4,352,11,341,True,synthetic_extension
+2026-12-07,Monday,Dinner,"Paneer Toofani, Green Rice, Masoor Ki Dal, Roti",Paneer Toofani,4.0,530,0,0,1,0,End Term Exams / Jury,Exam,19.0,0.0,459.0,487.0,490.4,501,30,471,True,synthetic_extension
+2026-12-08,Tuesday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,512,0,0,1,0,End Term Exams / Jury,Exam,20.6,0.0,345.0,393.0,366.7,420,16,404,True,synthetic_extension
+2026-12-08,Tuesday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Rice, Roti",Honey Chilli Potato,4.7,512,0,0,1,0,End Term Exams / Jury,Exam,20.6,0.0,526.0,391.0,464.1,502,24,478,True,synthetic_extension
+2026-12-08,Tuesday,High Tea,"Pasta, Tea, Coffee, Milk",Pasta,4.0,512,0,0,1,0,End Term Exams / Jury,Exam,20.6,0.0,341.0,333.0,329.6,340,21,319,True,synthetic_extension
+2026-12-08,Tuesday,Dinner,"Daal Baati Churma, Paratha, Aloo Matar, Rice",Daal Baati Churma,3.1,512,0,0,1,0,End Term Exams / Jury,Exam,20.6,0.0,471.0,515.0,488.1,446,28,418,True,synthetic_extension
+2026-12-09,Wednesday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,515,0,0,1,0,End Term Exams / Jury,Exam,22.8,0.0,404.0,387.0,368.3,447,28,419,True,synthetic_extension
+2026-12-09,Wednesday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti",Soyabean Masala,2.5,515,0,0,1,0,End Term Exams / Jury,Exam,22.8,0.0,478.0,480.0,476.6,455,26,429,True,synthetic_extension
+2026-12-09,Wednesday,High Tea,"Samosa, Tea, Coffee, Milk, Chutney",Samosa,4.5,515,0,0,1,0,End Term Exams / Jury,Exam,22.8,0.0,319.0,347.0,327.6,386,23,363,True,synthetic_extension
+2026-12-09,Wednesday,Dinner,"Achari Aloo, Kala Chana, Dal, Rice, Sweet, Roti",Achari Aloo,3.5,515,0,0,1,0,End Term Exams / Jury,Exam,22.8,0.0,418.0,514.0,474.3,491,22,469,True,synthetic_extension
+2026-12-10,Thursday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,507,0,0,1,0,End Term Exams / Jury,Exam,22.3,0.0,419.0,387.0,372.9,426,28,398,True,synthetic_extension
+2026-12-10,Thursday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,507,0,0,1,0,End Term Exams / Jury,Exam,22.3,0.0,429.0,463.0,469.3,514,35,479,True,synthetic_extension
+2026-12-10,Thursday,High Tea,"Dal Vada, Tea, Coffee, Milk",Dal Vada,3.4,507,0,0,1,0,End Term Exams / Jury,Exam,22.3,0.0,363.0,298.0,329.9,320,26,294,True,synthetic_extension
+2026-12-10,Thursday,Dinner,"Chole Bhature, Masala Rice, Boondi Raita, Ice Cream, Chicken, Roti",Chole Bhature,4.8,507,0,0,1,0,End Term Exams / Jury,Exam,22.3,0.0,469.0,491.0,467.9,515,35,480,True,synthetic_extension
+2026-12-11,Friday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,523,0,0,1,0,End Term Exams / Jury,Exam,20.1,0.0,398.0,393.0,374.4,431,24,407,True,synthetic_extension
+2026-12-11,Friday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,523,0,0,1,0,End Term Exams / Jury,Exam,20.1,0.0,479.0,441.0,471.6,484,32,452,True,synthetic_extension
+2026-12-11,Friday,High Tea,"Maggie, Tea, Coffee, Milk",Maggie,4.8,523,0,0,1,0,End Term Exams / Jury,Exam,20.1,0.0,294.0,314.0,329.3,371,25,346,True,synthetic_extension
+2026-12-11,Friday,Dinner,"Matar Paneer, Mix Daal, Jeera Rice, Gulab Jamun, Roti",Matar Paneer,4.8,523,0,0,1,0,End Term Exams / Jury,Exam,20.1,0.0,480.0,499.0,466.3,535,27,508,True,synthetic_extension
+2026-12-12,Saturday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter",Uttapam,4.7,509,1,0,1,0,End Term Exams / Jury,Exam,19.5,0.0,407.0,356.0,376.4,356,32,324,True,synthetic_extension
+2026-12-12,Saturday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,509,1,0,1,0,End Term Exams / Jury,Exam,19.5,0.0,452.0,486.0,473.1,463,30,433,True,synthetic_extension
+2026-12-12,Saturday,High Tea,"Bread Pakoda, Tea, Coffee, Milk",Bread Pakoda,4.0,509,1,0,1,0,End Term Exams / Jury,Exam,19.5,0.0,346.0,307.0,333.9,337,17,320,True,synthetic_extension
+2026-12-12,Saturday,Dinner,"Dum Aloo, Cabbage Matar, Daal, Rice, Roti",Dum Aloo,3.7,509,1,0,1,0,End Term Exams / Jury,Exam,19.5,0.0,508.0,468.0,467.6,475,39,436,True,synthetic_extension
+2026-12-13,Sunday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,513,1,0,1,0,End Term Exams / Jury,Exam,22.2,0.0,324.0,306.0,371.9,351,20,331,True,synthetic_extension
+2026-12-13,Sunday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Buttermilk, Roti",Kadhi Pakoda,3.8,513,1,0,1,0,End Term Exams / Jury,Exam,22.2,0.0,433.0,462.0,465.6,471,26,445,True,synthetic_extension
+2026-12-13,Sunday,High Tea,"Paani Puri, Tea, Coffee, Milk",Paani Puri,4.3,513,1,0,1,0,End Term Exams / Jury,Exam,22.2,0.0,320.0,367.0,335.7,372,35,337,True,synthetic_extension
+2026-12-13,Sunday,Dinner,"Kadhai Paneer, Daal Makhani, Jeera Rice, Roti, Salad",Kadhai Paneer,4.8,513,1,0,1,0,End Term Exams / Jury,Exam,22.2,0.0,436.0,459.0,463.0,481,30,451,True,synthetic_extension
+2026-12-14,Monday,Breakfast,"Moong Dal Chilla, Chutney, Bread, Butter, Milk",Moong Dal Chilla,3.9,517,0,0,1,0,End Term Exams / Jury,Exam,19.5,0.0,331.0,345.0,375.4,392,22,370,True,synthetic_extension
+2026-12-14,Monday,Lunch,"Malai Pyaz, Sevtamatar, Daal, Rice, Buttermilk, Roti",Malai Pyaz,3.2,517,0,0,1,0,End Term Exams / Jury,Exam,19.5,0.0,445.0,526.0,463.1,469,29,440,True,synthetic_extension
+2026-12-14,Monday,High Tea,"Crispy Corn, Tea, Coffee, Milk",Crispy Corn,4.0,517,0,0,1,0,End Term Exams / Jury,Exam,19.5,0.0,337.0,341.0,331.4,349,25,324,True,synthetic_extension
+2026-12-14,Monday,Dinner,"Palak Paneer, Daal Makhni, Jeera Rice, Roti",Palak Paneer,4.5,517,0,0,1,0,End Term Exams / Jury,Exam,19.5,0.0,451.0,471.0,461.9,532,25,507,True,synthetic_extension
+2026-12-15,Tuesday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea",Daal Pakwaan,2.6,518,0,0,1,0,End Term Exams / Jury,Exam,20.6,0.0,370.0,404.0,379.0,367,18,349,True,synthetic_extension
+2026-12-15,Tuesday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti, Salad",Rajma,4.8,518,0,0,1,0,End Term Exams / Jury,Exam,20.6,0.0,440.0,478.0,450.9,530,25,505,True,synthetic_extension
+2026-12-15,Tuesday,High Tea,"White Dhokla, Green Chutney, Tea, Coffee",White Dhokla,3.6,518,0,0,1,0,End Term Exams / Jury,Exam,20.6,0.0,324.0,319.0,329.0,329,18,311,True,synthetic_extension
+2026-12-15,Tuesday,Dinner,"Malai Kofta, Dum Biryani, Boondi Raita, Roti",Malai Kofta,3.6,518,0,0,1,0,End Term Exams / Jury,Exam,20.6,0.0,507.0,418.0,467.0,479,28,451,True,synthetic_extension
+2026-12-16,Wednesday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,526,0,0,1,0,End Term Exams / Jury,Exam,19.4,0.0,349.0,419.0,371.1,451,28,423,True,synthetic_extension
+2026-12-16,Wednesday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Rice, Roti",Honey Chilli Potato,4.7,526,0,0,1,0,End Term Exams / Jury,Exam,19.4,0.0,505.0,429.0,454.7,545,32,513,True,synthetic_extension
+2026-12-16,Wednesday,High Tea,"Cutlet, Tea, Coffee, Milk",Cutlet,3.8,526,0,0,1,0,End Term Exams / Jury,Exam,19.4,0.0,311.0,363.0,327.9,360,25,335,True,synthetic_extension
+2026-12-16,Wednesday,Dinner,"Besan gatta, Lauki Chana, Daal Tadka, Rice, Roti",Besan Gatta,3.3,526,0,0,1,0,End Term Exams / Jury,Exam,19.4,0.0,451.0,469.0,471.7,491,33,458,True,synthetic_extension
+2026-12-17,Thursday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,506,0,0,1,0,End Term Exams / Jury,Exam,21.1,0.0,423.0,398.0,371.7,404,21,383,True,synthetic_extension
+2026-12-17,Thursday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti",Soyabean Masala,2.5,506,0,0,1,0,End Term Exams / Jury,Exam,21.1,0.0,513.0,479.0,466.7,437,33,404,True,synthetic_extension
+2026-12-17,Thursday,High Tea,"Aloo Chole Tikki, Tea, Coffee, Milk",Aloo Chole Tikki,4.5,506,0,0,1,0,End Term Exams / Jury,Exam,21.1,0.0,335.0,294.0,323.9,353,21,332,True,synthetic_extension
+2026-12-17,Thursday,Dinner,"Paneer Toofani, Green Rice, Masoor Ki Dal, Roti",Paneer Toofani,4.0,506,0,0,1,0,End Term Exams / Jury,Exam,21.1,0.0,458.0,480.0,470.1,498,29,469,True,synthetic_extension
+2026-12-18,Friday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,524,0,0,0,0,None,Normal,16.9,0.0,383.0,407.0,369.6,401,17,384,True,synthetic_extension
+2026-12-18,Friday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,524,0,0,0,0,None,Normal,16.9,0.0,404.0,452.0,456.0,527,26,501,True,synthetic_extension
+2026-12-18,Friday,High Tea,"Bhel Puri, Tea, Coffee, Milk",Bhel Puri,4.2,524,0,0,0,0,None,Normal,16.9,0.0,332.0,346.0,329.3,330,21,309,True,synthetic_extension
+2026-12-18,Friday,Dinner,"Daal Baati Churma, Paratha, Aloo Matar, Rice",Daal Baati Churma,3.1,524,0,0,0,0,None,Normal,16.9,0.0,469.0,508.0,468.6,481,21,460,True,synthetic_extension
+2026-12-19,Saturday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,423,1,0,0,0,None,Low,21.1,0.0,384.0,324.0,366.3,243,9,234,True,synthetic_extension
+2026-12-19,Saturday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,423,1,0,0,0,None,Low,21.1,0.0,501.0,433.0,463.0,390,29,361,True,synthetic_extension
+2026-12-19,Saturday,High Tea,"Pasta, Tea, Coffee, Milk",Pasta,4.0,423,1,0,0,0,None,Low,21.1,0.0,309.0,320.0,324.0,248,21,227,True,synthetic_extension
+2026-12-19,Saturday,Dinner,"Achari Aloo, Kala Chana, Dal, Rice, Sweet, Roti",Achari Aloo,3.5,423,1,0,0,0,None,Low,21.1,0.0,460.0,436.0,461.7,363,32,331,True,synthetic_extension
+2026-12-20,Sunday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter",Uttapam,4.7,447,1,0,0,0,None,Low,21.3,0.0,234.0,331.0,353.4,283,16,267,True,synthetic_extension
+2026-12-20,Sunday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,447,1,0,0,0,None,Low,21.3,0.0,361.0,445.0,452.7,419,31,388,True,synthetic_extension
+2026-12-20,Sunday,High Tea,"Samosa, Tea, Coffee, Milk, Chutney",Samosa,4.5,447,1,0,0,0,None,Low,21.3,0.0,227.0,337.0,310.7,313,17,296,True,synthetic_extension
+2026-12-20,Sunday,Dinner,"Chole Bhature, Masala Rice, Boondi Raita, Ice Cream, Chicken, Roti",Chole Bhature,4.8,447,1,0,0,0,None,Low,21.3,0.0,331.0,451.0,446.7,440,30,410,True,synthetic_extension
+2026-12-21,Monday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,60,0,1,0,0,Winter Vacation,Vacation,19.4,0.0,267.0,370.0,344.3,45,1,44,True,synthetic_extension
+2026-12-21,Monday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Buttermilk, Roti",Kadhi Pakoda,3.8,60,0,1,0,0,Winter Vacation,Vacation,19.4,0.0,388.0,440.0,444.6,63,3,60,True,synthetic_extension
+2026-12-21,Monday,High Tea,"Dal Vada, Tea, Coffee, Milk",Dal Vada,3.4,60,0,1,0,0,Winter Vacation,Vacation,19.4,0.0,296.0,324.0,304.9,32,7,25,True,synthetic_extension
+2026-12-21,Monday,Dinner,"Matar Paneer, Mix Daal, Jeera Rice, Gulab Jamun, Roti",Matar Paneer,4.8,60,0,1,0,0,Winter Vacation,Vacation,19.4,0.0,410.0,507.0,440.9,48,4,44,True,synthetic_extension
+2026-12-22,Tuesday,Breakfast,"Moong Dal Chilla, Chutney, Bread, Butter, Milk",Moong Dal Chilla,3.9,68,0,1,0,0,Winter Vacation,Vacation,23.3,0.0,44.0,349.0,297.7,37,0,37,True,synthetic_extension
+2026-12-22,Tuesday,Lunch,"Malai Pyaz, Sevtamatar, Daal, Rice, Buttermilk, Roti",Malai Pyaz,3.2,68,0,1,0,0,Winter Vacation,Vacation,23.3,0.0,60.0,505.0,390.3,56,0,56,True,synthetic_extension
+2026-12-22,Tuesday,High Tea,"Maggie, Tea, Coffee, Milk",Maggie,4.8,68,0,1,0,0,Winter Vacation,Vacation,23.3,0.0,25.0,311.0,262.1,55,0,55,True,synthetic_extension
+2026-12-22,Tuesday,Dinner,"Dum Aloo, Cabbage Matar, Daal, Rice, Roti",Dum Aloo,3.7,68,0,1,0,0,Winter Vacation,Vacation,23.3,0.0,44.0,451.0,374.7,72,4,68,True,synthetic_extension
+2026-12-23,Wednesday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea",Daal Pakwaan,2.6,88,0,1,0,0,Winter Vacation,Vacation,19.2,0.0,37.0,423.0,253.1,96,9,87,True,synthetic_extension
+2026-12-23,Wednesday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti, Salad",Rajma,4.8,88,0,1,0,0,Winter Vacation,Vacation,19.2,0.0,56.0,513.0,326.1,73,4,69,True,synthetic_extension
+2026-12-23,Wednesday,High Tea,"Bread Pakoda, Tea, Coffee, Milk",Bread Pakoda,4.0,88,0,1,0,0,Winter Vacation,Vacation,19.2,0.0,55.0,335.0,225.6,61,5,56,True,synthetic_extension
+2026-12-23,Wednesday,Dinner,"Kadhai Paneer, Daal Makhani, Jeera Rice, Roti, Salad",Kadhai Paneer,4.8,88,0,1,0,0,Winter Vacation,Vacation,19.2,0.0,68.0,458.0,320.0,96,8,88,True,synthetic_extension
+2026-12-24,Thursday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,58,0,1,0,0,Winter Vacation,Vacation,18.0,0.0,87.0,383.0,205.1,57,3,54,True,synthetic_extension
+2026-12-24,Thursday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Rice, Roti",Honey Chilli Potato,4.7,58,0,1,0,0,Winter Vacation,Vacation,18.0,0.0,69.0,404.0,262.7,58,0,58,True,synthetic_extension
+2026-12-24,Thursday,High Tea,"Paani Puri, Tea, Coffee, Milk",Paani Puri,4.3,58,0,1,0,0,Winter Vacation,Vacation,18.0,0.0,56.0,332.0,185.7,36,0,36,True,synthetic_extension
+2026-12-24,Thursday,Dinner,"Palak Paneer, Daal Makhni, Jeera Rice, Roti",Palak Paneer,4.5,58,0,1,0,0,Winter Vacation,Vacation,18.0,0.0,88.0,469.0,267.1,33,0,33,True,synthetic_extension
+2026-12-25,Friday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,50,0,1,0,0,Winter Vacation,Vacation,26.2,0.0,54.0,384.0,158.1,57,7,50,True,synthetic_extension
+2026-12-25,Friday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti",Soyabean Masala,2.5,50,0,1,0,0,Winter Vacation,Vacation,26.2,0.0,58.0,501.0,213.3,29,0,29,True,synthetic_extension
+2026-12-25,Friday,High Tea,"Crispy Corn, Tea, Coffee, Milk",Crispy Corn,4.0,50,0,1,0,0,Winter Vacation,Vacation,26.2,0.0,36.0,309.0,143.4,5,0,5,True,synthetic_extension
+2026-12-25,Friday,Dinner,"Malai Kofta, Dum Biryani, Boondi Raita, Roti",Malai Kofta,3.6,50,0,1,0,0,Winter Vacation,Vacation,26.2,0.0,33.0,460.0,204.9,57,8,49,True,synthetic_extension
+2026-12-26,Saturday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,65,1,1,0,0,Winter Vacation,Vacation,21.2,0.0,50.0,234.0,110.4,47,1,46,True,synthetic_extension
+2026-12-26,Saturday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,65,1,1,0,0,Winter Vacation,Vacation,21.2,0.0,29.0,361.0,145.9,48,2,46,True,synthetic_extension
+2026-12-26,Saturday,High Tea,"White Dhokla, Green Chutney, Tea, Coffee",White Dhokla,3.6,65,1,1,0,0,Winter Vacation,Vacation,21.2,0.0,5.0,227.0,100.0,34,7,27,True,synthetic_extension
+2026-12-26,Saturday,Dinner,"Besan gatta, Lauki Chana, Daal Tadka, Rice, Roti",Besan Gatta,3.3,65,1,1,0,0,Winter Vacation,Vacation,21.2,0.0,49.0,331.0,146.1,40,0,40,True,synthetic_extension
+2026-12-27,Sunday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,59,1,1,0,0,Winter Vacation,Vacation,16.4,0.0,46.0,267.0,83.6,37,3,34,True,synthetic_extension
+2026-12-27,Sunday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,59,1,1,0,0,Winter Vacation,Vacation,16.4,0.0,46.0,388.0,100.9,70,14,56,True,synthetic_extension
+2026-12-27,Sunday,High Tea,"Cutlet, Tea, Coffee, Milk",Cutlet,3.8,59,1,1,0,0,Winter Vacation,Vacation,16.4,0.0,27.0,296.0,71.4,15,10,5,True,synthetic_extension
+2026-12-27,Sunday,Dinner,"Paneer Toofani, Green Rice, Masoor Ki Dal, Roti",Paneer Toofani,4.0,59,1,1,0,0,Winter Vacation,Vacation,16.4,0.0,40.0,410.0,104.6,67,8,59,True,synthetic_extension
+2026-12-28,Monday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter",Uttapam,4.7,50,0,1,0,0,Winter Vacation,Vacation,17.9,0.0,34.0,44.0,50.3,33,6,27,True,synthetic_extension
+2026-12-28,Monday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,50,0,1,0,0,Winter Vacation,Vacation,17.9,0.0,56.0,60.0,53.4,22,0,22,True,synthetic_extension
+2026-12-28,Monday,High Tea,"Aloo Chole Tikki, Tea, Coffee, Milk",Aloo Chole Tikki,4.5,50,0,1,0,0,Winter Vacation,Vacation,17.9,0.0,5.0,25.0,29.9,48,0,48,True,synthetic_extension
+2026-12-28,Monday,Dinner,"Daal Baati Churma, Paratha, Aloo Matar, Rice",Daal Baati Churma,3.1,50,0,1,0,0,Winter Vacation,Vacation,17.9,0.0,59.0,44.0,54.4,16,0,16,True,synthetic_extension
+2026-12-29,Tuesday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,80,0,1,0,0,Winter Vacation,Vacation,17.8,0.0,27.0,37.0,47.9,62,6,56,True,synthetic_extension
+2026-12-29,Tuesday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Buttermilk, Roti",Kadhi Pakoda,3.8,80,0,1,0,0,Winter Vacation,Vacation,17.8,0.0,22.0,56.0,48.0,88,12,76,True,synthetic_extension
+2026-12-29,Tuesday,High Tea,"Bhel Puri, Tea, Coffee, Milk",Bhel Puri,4.2,80,0,1,0,0,Winter Vacation,Vacation,17.8,0.0,48.0,55.0,33.1,60,2,58,True,synthetic_extension
+2026-12-29,Tuesday,Dinner,"Achari Aloo, Kala Chana, Dal, Rice, Sweet, Roti",Achari Aloo,3.5,80,0,1,0,0,Winter Vacation,Vacation,17.8,0.0,16.0,68.0,50.4,42,5,37,True,synthetic_extension
+2026-12-30,Wednesday,Breakfast,"Moong Dal Chilla, Chutney, Bread, Butter, Milk",Moong Dal Chilla,3.9,88,0,1,0,0,Winter Vacation,Vacation,19.8,0.0,56.0,87.0,50.6,60,1,59,True,synthetic_extension
+2026-12-30,Wednesday,Lunch,"Malai Pyaz, Sevtamatar, Daal, Rice, Buttermilk, Roti",Malai Pyaz,3.2,88,0,1,0,0,Winter Vacation,Vacation,19.8,0.0,76.0,69.0,50.9,51,1,50,True,synthetic_extension
+2026-12-30,Wednesday,High Tea,"Pasta, Tea, Coffee, Milk",Pasta,4.0,88,0,1,0,0,Winter Vacation,Vacation,19.8,0.0,58.0,56.0,33.6,57,3,54,True,synthetic_extension
+2026-12-30,Wednesday,Dinner,"Chole Bhature, Masala Rice, Boondi Raita, Ice Cream, Chicken, Roti",Chole Bhature,4.8,88,0,1,0,0,Winter Vacation,Vacation,19.8,0.0,37.0,88.0,46.0,82,7,75,True,synthetic_extension
+2026-12-31,Thursday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea",Daal Pakwaan,2.6,58,0,1,0,0,Winter Vacation,Vacation,17.8,0.0,59.0,54.0,46.6,36,1,35,True,synthetic_extension
+2026-12-31,Thursday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti, Salad",Rajma,4.8,58,0,1,0,0,Winter Vacation,Vacation,17.8,0.0,50.0,58.0,48.1,45,10,35,True,synthetic_extension
+2026-12-31,Thursday,High Tea,"Samosa, Tea, Coffee, Milk, Chutney",Samosa,4.5,58,0,1,0,0,Winter Vacation,Vacation,17.8,0.0,54.0,36.0,33.3,68,10,58,True,synthetic_extension
+2026-12-31,Thursday,Dinner,"Matar Paneer, Mix Daal, Jeera Rice, Gulab Jamun, Roti",Matar Paneer,4.8,58,0,1,0,0,Winter Vacation,Vacation,17.8,0.0,75.0,33.0,44.1,75,17,58,True,synthetic_extension
+2027-01-01,Friday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,56,0,1,0,0,Winter Vacation,Vacation,15.0,0.0,35.0,50.0,43.9,58,2,56,True,synthetic_extension
+2027-01-01,Friday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Rice, Roti",Honey Chilli Potato,4.7,56,0,1,0,0,Winter Vacation,Vacation,15.0,0.0,35.0,29.0,44.9,56,0,56,True,synthetic_extension
+2027-01-01,Friday,High Tea,"Dal Vada, Tea, Coffee, Milk",Dal Vada,3.4,56,0,1,0,0,Winter Vacation,Vacation,15.0,0.0,58.0,5.0,36.4,32,7,25,True,synthetic_extension
+2027-01-01,Friday,Dinner,"Dum Aloo, Cabbage Matar, Daal, Rice, Roti",Dum Aloo,3.7,56,0,1,0,0,Winter Vacation,Vacation,15.0,0.0,58.0,49.0,47.7,57,1,56,True,synthetic_extension
+2027-01-02,Saturday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,66,1,1,0,0,Winter Vacation,Vacation,15.2,0.0,56.0,46.0,44.7,39,8,31,True,synthetic_extension
+2027-01-02,Saturday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti",Soyabean Masala,2.5,66,1,1,0,0,Winter Vacation,Vacation,15.2,0.0,56.0,46.0,48.7,33,10,23,True,synthetic_extension
+2027-01-02,Saturday,High Tea,"Maggie, Tea, Coffee, Milk",Maggie,4.8,66,1,1,0,0,Winter Vacation,Vacation,15.2,0.0,25.0,27.0,39.3,34,2,32,True,synthetic_extension
+2027-01-02,Saturday,Dinner,"Kadhai Paneer, Daal Makhani, Jeera Rice, Roti, Salad",Kadhai Paneer,4.8,66,1,1,0,0,Winter Vacation,Vacation,15.2,0.0,56.0,40.0,48.7,46,5,41,True,synthetic_extension
+2027-01-03,Sunday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,72,1,1,0,0,Winter Vacation,Vacation,15.8,0.0,31.0,34.0,42.6,52,5,47,True,synthetic_extension
+2027-01-03,Sunday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,72,1,1,0,0,Winter Vacation,Vacation,15.8,0.0,23.0,56.0,45.4,67,4,63,True,synthetic_extension
+2027-01-03,Sunday,High Tea,"Bread Pakoda, Tea, Coffee, Milk",Bread Pakoda,4.0,72,1,1,0,0,Winter Vacation,Vacation,15.8,0.0,32.0,5.0,40.0,42,0,42,True,synthetic_extension
+2027-01-03,Sunday,Dinner,"Palak Paneer, Daal Makhni, Jeera Rice, Roti",Palak Paneer,4.5,72,1,1,0,0,Winter Vacation,Vacation,15.8,0.0,41.0,59.0,48.9,64,6,58,True,synthetic_extension
+2027-01-04,Monday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,82,0,1,0,0,Winter Vacation,Vacation,17.8,0.0,47.0,27.0,44.4,49,3,46,True,synthetic_extension
+2027-01-04,Monday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,82,0,1,0,0,Winter Vacation,Vacation,17.8,0.0,63.0,22.0,46.4,53,1,52,True,synthetic_extension
+2027-01-04,Monday,High Tea,"Paani Puri, Tea, Coffee, Milk",Paani Puri,4.3,82,0,1,0,0,Winter Vacation,Vacation,17.8,0.0,42.0,48.0,45.3,51,5,46,True,synthetic_extension
+2027-01-04,Monday,Dinner,"Malai Kofta, Dum Biryani, Boondi Raita, Roti",Malai Kofta,3.6,82,0,1,0,0,Winter Vacation,Vacation,17.8,0.0,58.0,16.0,48.7,82,6,76,True,synthetic_extension
+2027-01-05,Tuesday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter",Uttapam,4.7,70,0,1,0,0,Winter Vacation,Vacation,16.5,0.0,46.0,56.0,47.1,46,5,41,True,synthetic_extension
+2027-01-05,Tuesday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,70,0,1,0,0,Winter Vacation,Vacation,16.5,0.0,52.0,76.0,50.7,68,1,67,True,synthetic_extension
+2027-01-05,Tuesday,High Tea,"Crispy Corn, Tea, Coffee, Milk",Crispy Corn,4.0,70,0,1,0,0,Winter Vacation,Vacation,16.5,0.0,46.0,58.0,45.0,25,7,18,True,synthetic_extension
+2027-01-05,Tuesday,Dinner,"Besan gatta, Lauki Chana, Daal Tadka, Rice, Roti",Besan Gatta,3.3,70,0,1,0,0,Winter Vacation,Vacation,16.5,0.0,76.0,37.0,57.3,44,0,44,True,synthetic_extension
+2027-01-06,Wednesday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,74,0,1,0,0,Winter Vacation,Vacation,15.1,0.0,41.0,59.0,45.0,49,7,42,True,synthetic_extension
+2027-01-06,Wednesday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Buttermilk, Roti",Kadhi Pakoda,3.8,74,0,1,0,0,Winter Vacation,Vacation,15.1,0.0,67.0,50.0,49.4,55,0,55,True,synthetic_extension
+2027-01-06,Wednesday,High Tea,"White Dhokla, Green Chutney, Tea, Coffee",White Dhokla,3.6,74,0,1,0,0,Winter Vacation,Vacation,15.1,0.0,18.0,54.0,39.3,28,0,28,True,synthetic_extension
+2027-01-06,Wednesday,Dinner,"Paneer Toofani, Green Rice, Masoor Ki Dal, Roti",Paneer Toofani,4.0,74,0,1,0,0,Winter Vacation,Vacation,15.1,0.0,44.0,75.0,58.3,77,3,74,True,synthetic_extension
+2027-01-07,Thursday,Breakfast,"Moong Dal Chilla, Chutney, Bread, Butter, Milk",Moong Dal Chilla,3.9,78,0,1,0,0,Winter Vacation,Vacation,17.6,0.0,42.0,35.0,42.6,59,5,54,True,synthetic_extension
+2027-01-07,Thursday,Lunch,"Malai Pyaz, Sevtamatar, Daal, Rice, Buttermilk, Roti",Malai Pyaz,3.2,78,0,1,0,0,Winter Vacation,Vacation,17.6,0.0,55.0,35.0,50.1,61,9,52,True,synthetic_extension
+2027-01-07,Thursday,High Tea,"Cutlet, Tea, Coffee, Milk",Cutlet,3.8,78,0,1,0,0,Winter Vacation,Vacation,17.6,0.0,28.0,58.0,35.6,64,7,57,True,synthetic_extension
+2027-01-07,Thursday,Dinner,"Daal Baati Churma, Paratha, Aloo Matar, Rice",Daal Baati Churma,3.1,78,0,1,0,0,Winter Vacation,Vacation,17.6,0.0,74.0,58.0,58.1,63,0,63,True,synthetic_extension
+2027-01-08,Friday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea",Daal Pakwaan,2.6,67,0,1,0,0,Winter Vacation,Vacation,16.7,0.0,54.0,56.0,45.3,55,6,49,True,synthetic_extension
+2027-01-08,Friday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti, Salad",Rajma,4.8,67,0,1,0,0,Winter Vacation,Vacation,16.7,0.0,52.0,56.0,52.6,74,7,67,True,synthetic_extension
+2027-01-08,Friday,High Tea,"Aloo Chole Tikki, Tea, Coffee, Milk",Aloo Chole Tikki,4.5,67,0,1,0,0,Winter Vacation,Vacation,16.7,0.0,57.0,25.0,35.4,33,0,33,True,synthetic_extension
+2027-01-08,Friday,Dinner,"Achari Aloo, Kala Chana, Dal, Rice, Sweet, Roti",Achari Aloo,3.5,67,0,1,0,0,Winter Vacation,Vacation,16.7,0.0,63.0,56.0,58.9,50,8,42,True,synthetic_extension
+2027-01-09,Saturday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,89,1,1,0,0,Winter Vacation,Vacation,17.1,0.0,49.0,31.0,44.3,94,5,89,True,synthetic_extension
+2027-01-09,Saturday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Rice, Roti",Honey Chilli Potato,4.7,89,1,1,0,0,Winter Vacation,Vacation,17.1,0.0,67.0,23.0,54.1,93,6,87,True,synthetic_extension
+2027-01-09,Saturday,High Tea,"Bhel Puri, Tea, Coffee, Milk",Bhel Puri,4.2,89,1,1,0,0,Winter Vacation,Vacation,17.1,0.0,33.0,32.0,36.6,59,0,59,True,synthetic_extension
+2027-01-09,Saturday,Dinner,"Chole Bhature, Masala Rice, Boondi Raita, Ice Cream, Chicken, Roti",Chole Bhature,4.8,89,1,1,0,0,Winter Vacation,Vacation,17.1,0.0,42.0,41.0,56.9,79,1,78,True,synthetic_extension
+2027-01-10,Sunday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,62,1,1,0,0,Winter Vacation,Vacation,21.3,0.0,89.0,47.0,52.6,29,4,25,True,synthetic_extension
+2027-01-10,Sunday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti",Soyabean Masala,2.5,62,1,1,0,0,Winter Vacation,Vacation,21.3,0.0,87.0,63.0,63.3,63,5,58,True,synthetic_extension
+2027-01-10,Sunday,High Tea,"Pasta, Tea, Coffee, Milk",Pasta,4.0,62,1,1,0,0,Winter Vacation,Vacation,21.3,0.0,59.0,42.0,40.4,28,0,28,True,synthetic_extension
+2027-01-10,Sunday,Dinner,"Matar Paneer, Mix Daal, Jeera Rice, Gulab Jamun, Roti",Matar Paneer,4.8,62,1,1,0,0,Winter Vacation,Vacation,21.3,0.0,78.0,58.0,62.1,67,5,62,True,synthetic_extension
+2027-01-11,Monday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,475,0,0,0,0,None,Normal,17.6,0.0,25.0,46.0,49.4,381,24,357,True,synthetic_extension
+2027-01-11,Monday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,475,0,0,0,0,None,Normal,17.6,0.0,58.0,52.0,62.6,422,24,398,True,synthetic_extension
+2027-01-11,Monday,High Tea,"Samosa, Tea, Coffee, Milk, Chutney",Samosa,4.5,475,0,0,0,0,None,Normal,17.6,0.0,28.0,46.0,38.4,297,16,281,True,synthetic_extension
+2027-01-11,Monday,Dinner,"Dum Aloo, Cabbage Matar, Daal, Rice, Roti",Dum Aloo,3.7,475,0,0,0,0,None,Normal,17.6,0.0,62.0,76.0,62.7,412,16,396,True,synthetic_extension
+2027-01-12,Tuesday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,483,0,0,0,0,None,Normal,16.2,0.0,357.0,41.0,93.9,377,22,355,True,synthetic_extension
+2027-01-12,Tuesday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,483,0,0,0,0,None,Normal,16.2,0.0,398.0,67.0,112.0,439,36,403,True,synthetic_extension
+2027-01-12,Tuesday,High Tea,"Dal Vada, Tea, Coffee, Milk",Dal Vada,3.4,483,0,0,0,0,None,Normal,16.2,0.0,281.0,18.0,72.0,294,11,283,True,synthetic_extension
+2027-01-12,Tuesday,Dinner,"Kadhai Paneer, Daal Makhani, Jeera Rice, Roti, Salad",Kadhai Paneer,4.8,483,0,0,0,0,None,Normal,16.2,0.0,396.0,44.0,108.4,484,18,466,True,synthetic_extension
+2027-01-13,Wednesday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter",Uttapam,4.7,499,0,0,0,0,None,Normal,16.1,0.0,355.0,42.0,138.7,381,23,358,True,synthetic_extension
+2027-01-13,Wednesday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,499,0,0,0,0,None,Normal,16.1,0.0,403.0,55.0,160.0,453,31,422,True,synthetic_extension
+2027-01-13,Wednesday,High Tea,"Maggie, Tea, Coffee, Milk",Maggie,4.8,499,0,0,0,0,None,Normal,16.1,0.0,283.0,28.0,109.9,342,11,331,True,synthetic_extension
+2027-01-13,Wednesday,Dinner,"Palak Paneer, Daal Makhni, Jeera Rice, Roti",Palak Paneer,4.5,499,0,0,0,0,None,Normal,16.1,0.0,466.0,74.0,168.7,480,24,456,True,synthetic_extension
+2027-01-14,Thursday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,480,0,0,0,0,None,Normal,17.2,0.0,358.0,54.0,183.9,402,21,381,True,synthetic_extension
+2027-01-14,Thursday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Buttermilk, Roti",Kadhi Pakoda,3.8,480,0,0,0,0,None,Normal,17.2,0.0,422.0,52.0,212.4,451,31,420,True,synthetic_extension
+2027-01-14,Thursday,High Tea,"Bread Pakoda, Tea, Coffee, Milk",Bread Pakoda,4.0,480,0,0,0,0,None,Normal,17.2,0.0,331.0,57.0,153.1,282,8,274,True,synthetic_extension
+2027-01-14,Thursday,Dinner,"Malai Kofta, Dum Biryani, Boondi Raita, Roti",Malai Kofta,3.6,480,0,0,0,0,None,Normal,17.2,0.0,456.0,63.0,223.3,449,26,423,True,synthetic_extension
+2027-01-15,Friday,Breakfast,"Moong Dal Chilla, Chutney, Bread, Butter, Milk",Moong Dal Chilla,3.9,481,0,0,0,0,None,Normal,14.3,0.0,381.0,49.0,230.6,363,25,338,True,synthetic_extension
+2027-01-15,Friday,Lunch,"Malai Pyaz, Sevtamatar, Daal, Rice, Buttermilk, Roti",Malai Pyaz,3.2,481,0,0,0,0,None,Normal,14.3,0.0,420.0,67.0,265.0,428,23,405,True,synthetic_extension
+2027-01-15,Friday,High Tea,"Paani Puri, Tea, Coffee, Milk",Paani Puri,4.3,481,0,0,0,0,None,Normal,14.3,0.0,274.0,33.0,184.1,332,16,316,True,synthetic_extension
+2027-01-15,Friday,Dinner,"Besan gatta, Lauki Chana, Daal Tadka, Rice, Roti",Besan Gatta,3.3,481,0,0,0,0,None,Normal,14.3,0.0,423.0,42.0,274.7,427,33,394,True,synthetic_extension
+2027-01-16,Saturday,Breakfast,"Daal Pakwaan, Bread, Butter, Milk, Tea",Daal Pakwaan,2.6,437,1,0,0,0,None,Low,15.0,0.0,338.0,89.0,271.9,200,9,191,True,synthetic_extension
+2027-01-16,Saturday,Lunch,"Rajma, Veg Jaipuri, Rice, Curd, Rasam, Roti, Salad",Rajma,4.8,437,1,0,0,0,None,Low,15.0,0.0,405.0,87.0,313.3,427,21,406,True,synthetic_extension
+2027-01-16,Saturday,High Tea,"Crispy Corn, Tea, Coffee, Milk",Crispy Corn,4.0,437,1,0,0,0,None,Low,15.0,0.0,316.0,59.0,224.6,240,3,237,True,synthetic_extension
+2027-01-16,Saturday,Dinner,"Paneer Toofani, Green Rice, Masoor Ki Dal, Roti",Paneer Toofani,4.0,437,1,0,0,0,None,Low,15.0,0.0,394.0,78.0,325.0,388,26,362,True,synthetic_extension
+2027-01-17,Sunday,Breakfast,"Poha, Fruits, Bread, Butter, Milk, Tea",Poha,4.7,453,1,0,0,0,None,Low,14.9,0.0,191.0,25.0,286.4,307,24,283,True,synthetic_extension
+2027-01-17,Sunday,Lunch,"Honey Chilli Potato, Dal, Dahi Tadka, Rice, Roti",Honey Chilli Potato,4.7,453,1,0,0,0,None,Low,14.9,0.0,406.0,58.0,358.9,429,28,401,True,synthetic_extension
+2027-01-17,Sunday,High Tea,"White Dhokla, Green Chutney, Tea, Coffee",White Dhokla,3.6,453,1,0,0,0,None,Low,14.9,0.0,237.0,28.0,250.0,279,15,264,True,synthetic_extension
+2027-01-17,Sunday,Dinner,"Daal Baati Churma, Paratha, Aloo Matar, Rice",Daal Baati Churma,3.1,453,1,0,0,0,None,Low,14.9,0.0,362.0,62.0,365.6,380,22,358,True,synthetic_extension
+2027-01-18,Monday,Breakfast,"Methi Thepla, Lehsun Chutney, Bread, Butter, Milk",Methi Thepla,4.3,529,0,0,0,0,None,Normal,17.1,0.0,283.0,357.0,323.3,430,33,397,True,synthetic_extension
+2027-01-18,Monday,Lunch,"Soyabean Masala, Kale Chane, Daal, Rice, Buttermilk, Roti",Soyabean Masala,2.5,529,0,0,0,0,None,Normal,17.1,0.0,401.0,398.0,407.9,451,27,424,True,synthetic_extension
+2027-01-18,Monday,High Tea,"Cutlet, Tea, Coffee, Milk",Cutlet,3.8,529,0,0,0,0,None,Normal,17.1,0.0,264.0,281.0,283.7,330,17,313,True,synthetic_extension
+2027-01-18,Monday,Dinner,"Achari Aloo, Kala Chana, Dal, Rice, Sweet, Roti",Achari Aloo,3.5,529,0,0,0,0,None,Normal,17.1,0.0,358.0,396.0,407.9,490,17,473,True,synthetic_extension
+2027-01-19,Tuesday,Breakfast,"Aloo Paratha, Curd, Bread, Butter, Milk, Tea, Fruits",Aloo Paratha,4.7,511,0,0,0,0,None,Normal,18.3,0.0,397.0,355.0,329.0,393,28,365,True,synthetic_extension
+2027-01-19,Tuesday,Lunch,"Aloo Chole, Poori, Soyabean Rice, Rice Kheer, Roti",Aloo Chole Puri,4.2,511,0,0,0,0,None,Normal,18.3,0.0,424.0,403.0,411.6,501,36,465,True,synthetic_extension
+2027-01-19,Tuesday,High Tea,"Aloo Chole Tikki, Tea, Coffee, Milk",Aloo Chole Tikki,4.5,511,0,0,0,0,None,Normal,18.3,0.0,313.0,283.0,288.3,330,16,314,True,synthetic_extension
+2027-01-19,Tuesday,Dinner,"Chole Bhature, Masala Rice, Boondi Raita, Ice Cream, Chicken, Roti",Chole Bhature,4.8,511,0,0,0,0,None,Normal,18.3,0.0,473.0,466.0,418.9,488,20,468,True,synthetic_extension
+2027-01-20,Wednesday,Breakfast,"Idli Sambhar, Coconut Chutney, Bread, Butter, Milk",Idli Sambhar,4.2,507,0,0,0,0,None,Normal,15.5,0.0,365.0,358.0,330.4,358,28,330,True,synthetic_extension
+2027-01-20,Wednesday,Lunch,"Kurkure Bhindi, Dal Rice, Buttermilk, Lobia Masala, Roti",Kurkure Bhindi,3.4,507,0,0,0,0,None,Normal,15.5,0.0,465.0,422.0,420.4,467,23,444,True,synthetic_extension
+2027-01-20,Wednesday,High Tea,"Bhel Puri, Tea, Coffee, Milk",Bhel Puri,4.2,507,0,0,0,0,None,Normal,15.5,0.0,314.0,331.0,292.7,326,15,311,True,synthetic_extension
+2027-01-20,Wednesday,Dinner,"Matar Paneer, Mix Daal, Jeera Rice, Gulab Jamun, Roti",Matar Paneer,4.8,507,0,0,0,0,None,Normal,15.5,0.0,468.0,456.0,419.1,519,32,487,True,synthetic_extension
+2027-01-21,Thursday,Breakfast,"Uttapam, Sambhar, Coconut Chutney, Bread, Butter",Uttapam,4.7,462,0,0,0,0,None,Normal,15.3,0.0,330.0,381.0,326.4,350,19,331,True,synthetic_extension
+2027-01-21,Thursday,Lunch,"Stuffed Tomato, Dal Rice, Aloo Tamatar Pyaz, Rasna, Roti",Stuffed Tomato,3.2,462,0,0,0,0,None,Normal,15.3,0.0,444.0,420.0,423.6,363,14,349,True,synthetic_extension
+2027-01-21,Thursday,High Tea,"Pasta, Tea, Coffee, Milk",Pasta,4.0,462,0,0,0,0,None,Normal,15.3,0.0,311.0,274.0,289.9,279,19,260,True,synthetic_extension
+2027-01-21,Thursday,Dinner,"Dum Aloo, Cabbage Matar, Daal, Rice, Roti",Dum Aloo,3.7,462,0,0,0,0,None,Normal,15.3,0.0,487.0,423.0,423.6,422,14,408,True,synthetic_extension
+2027-01-22,Friday,Breakfast,"Masala Dosa, Sambhar, Coconut Chutney, Bread, Butter, Milk",Masala Dosa,4.9,492,0,0,0,0,None,Normal,13.0,0.0,331.0,338.0,319.3,391,28,363,True,synthetic_extension
+2027-01-22,Friday,Lunch,"Kadhi Pakoda, Veg Kofta, Rice, Buttermilk, Roti",Kadhi Pakoda,3.8,492,0,0,0,0,None,Normal,13.0,0.0,349.0,405.0,413.4,435,19,416,True,synthetic_extension
+2027-01-22,Friday,High Tea,"Samosa, Tea, Coffee, Milk, Chutney",Samosa,4.5,492,0,0,0,0,None,Normal,13.0,0.0,260.0,316.0,287.9,322,15,307,True,synthetic_extension
+2027-01-22,Friday,Dinner,"Kadhai Paneer, Daal Makhani, Jeera Rice, Roti, Salad",Kadhai Paneer,4.8,492,0,0,0,0,None,Normal,13.0,0.0,408.0,394.0,421.4,489,28,461,True,synthetic_extension

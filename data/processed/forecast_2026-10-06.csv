@@ -1,0 +1,5 @@
+date,day_of_week,meal_type,main_dish,preference_score,menu_source,predicted_attendance,normal_diet_students,slim_diet_students,gym_diet_students,safety_buffer_pct,recommended_portions,buffer_portions
+2026-10-06,Tuesday,Breakfast,Uttapam,4.65,official_signed_menu,366,256,55,55,5.0%,385,19
+2026-10-06,Tuesday,Lunch,Rajma,4.8,official_signed_menu,454,318,68,68,5.0%,477,23
+2026-10-06,Tuesday,High Tea,Crispy Corn,4.0,official_signed_menu,308,216,46,46,5.0%,324,16
+2026-10-06,Tuesday,Dinner,Mutter Masala,3.45,official_signed_menu,431,302,65,64,5.0%,453,22

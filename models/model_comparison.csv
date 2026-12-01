@@ -1,0 +1,7 @@
+Model,MAE,RMSE,R2,MAPE (%),Std Residual,Max Underpred,Max Overpred
+Decision Tree,21.35,31.6,0.9622,34.09,31.57,144.35,140.0
+Lasso Regression,32.18,39.23,0.9417,68.46,38.4,89.89,107.72
+Linear Regression,34.26,43.06,0.9298,79.8,42.4,121.87,88.28
+XGBoost Regressor,39.02,45.6,0.9213,89.71,38.96,91.31,139.53
+Random Forest,39.15,47.77,0.9136,90.13,42.87,117.63,140.36
+Historical-Average Baseline,190.28,241.26,-1.2039,484.97,162.2,80.45,420.67

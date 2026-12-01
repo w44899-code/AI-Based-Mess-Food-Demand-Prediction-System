@@ -1,0 +1,16 @@
+Feature,Importance
+class_activity_level_Vacation,0.4650142081745712
+rolling_7_day_attendance,0.3188291681680649
+hostel_occupancy,0.12678083086186084
+meal_type_High Tea,0.03442145360126391
+meal_type_Breakfast,0.022949991157841697
+meal_preference_score,0.019710170674858956
+main_dish_Daal Pakwaan,0.00904183154419243
+main_dish_Soyabean Masala,0.0023852810309588487
+same_meal_last_week_attendance,0.0007376645105555793
+average_temperature_c,0.00012940027583177387
+previous_same_meal_attendance,0.0
+is_campus_event,0.0
+is_exam_period,0.0
+month,0.0
+rainfall_mm,0.0

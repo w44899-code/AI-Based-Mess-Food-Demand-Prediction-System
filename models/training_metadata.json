@@ -1,0 +1,19 @@
+{
+    "best_model": "Decision Tree",
+    "dataset_path": "data/processed/cleaned_mess_attendance.csv",
+    "total_records": 720,
+    "train_records": 576,
+    "test_records": 144,
+    "split_date": "2026-12-18",
+    "metrics": {
+        "Model": "Decision Tree",
+        "MAE": 21.35,
+        "RMSE": 31.6,
+        "R2": 0.9622,
+        "MAPE (%)": 34.09,
+        "Std Residual": 31.57,
+        "Max Underpred": 144.35,
+        "Max Overpred": 140.0
+    },
+    "is_synthetic_dataset": true
+}

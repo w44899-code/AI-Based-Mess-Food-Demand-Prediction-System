@@ -1,0 +1,5 @@
+date,day_of_week,meal_type,main_dish,preference_score,menu_source,predicted_attendance,safety_buffer_pct,recommended_portions,buffer_portions
+2027-01-23,Saturday,Breakfast,Methi Thepla,4.3,synthetic_extension,262,5.0%,276,14
+2027-01-23,Saturday,Lunch,Soyabean Masala,2.5,synthetic_extension,349,5.0%,367,18
+2027-01-23,Saturday,High Tea,Bhel Puri,4.15,synthetic_extension,262,5.0%,276,14
+2027-01-23,Saturday,Dinner,Paneer Toofani,4.05,synthetic_extension,390,5.0%,410,20
